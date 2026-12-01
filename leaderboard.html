@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tablica Wyników — Ranking Serwera</title>
+  <title>Tablica Wyników - Ranking Serwera</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1172,11 +1172,11 @@
         }
 
         if (statusEl) {
-          statusEl.innerHTML = '<span class="status-dot online"></span> Na żywo z bota';
+          statusEl.innerHTML = '';
         }
       } catch (e) {
         if (statusEl) {
-          statusEl.innerHTML = '<span class="status-dot offline"></span> Tryb demonstracyjny (brak połączenia z API)';
+          statusEl.innerHTML = '(brak połączenia z API)';
         }
       }
       render(document.getElementById('searchInput').value.trim());
