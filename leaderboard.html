@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tablica Wyników — Ranking Serwera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0c14;
+      --card-bg: #12121c;
+      --card-border: rgba(255, 255, 255, 0.06);
+      --accent-purple: #8a2be2;
+      --accent-light: #a29bfe;
+      --gold: #f5c518;
+      --silver: #e0e0e0;
+      --bronze: #cd7f32;
+      --text: #ffffff;
+      --text-muted: #8c8cae;
+      --font: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 16px 60px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 860px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 40%, var(--accent-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .status-dot.online {
+      background-color: #2ed573;
+      box-shadow: 0 0 8px rgba(46, 213, 115, 0.6);
+    }
+
+    .status-dot.offline {
+      background-color: #ffa502;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+    }
+
+    .tab-btn.active {
+      background: var(--accent-purple);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(138, 43, 226, 0.4);
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      max-width: 260px;
+    }
+
+    .search-box input {
+      width: 100%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: #fff;
+      font-family: var(--font);
+      font-size: 0.88rem;
+      padding: 9px 14px 9px 36px;
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent-purple);
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      fill: var(--text-muted);
+    }
+
+    .podium {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr 1fr;
+      gap: 14px;
+      align-items: flex-end;
+      margin-bottom: 28px;
+    }
+
+    .podium-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 20px 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .podium-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 28px rgba(138, 43, 226, 0.2);
+    }
+
+    .podium-card.first {
+      border-color: rgba(245, 197, 24, 0.4);
+      box-shadow: 0 8px 24px rgba(245, 197, 24, 0.12);
+      padding-top: 26px;
+    }
+
+    .podium-card.second {
+      border-color: rgba(224, 224, 224, 0.25);
+    }
+
+    .podium-card.third {
+      border-color: rgba(205, 127, 50, 0.25);
+    }
+
+    .podium-badge {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .podium-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+      border: 3px solid var(--accent-purple);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .podium-card.first .podium-avatar {
+      width: 72px;
+      height: 72px;
+      border-color: var(--gold);
+    }
+
+    .podium-name {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .podium-card.first .podium-name {
+      color: var(--gold);
+      font-size: 1.1rem;
+    }
+
+    .podium-stats {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .podium-stats span {
+      color: var(--accent-light);
+      font-weight: 700;
+    }
+
+    .leaderboard-list {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .rank-row {
+      display: flex;
+      align-items: center;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--card-border);
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+
+    .rank-row:last-child {
+      border-bottom: none;
+    }
+
+    .rank-row:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .rank-num {
+      width: 36px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .rank-num.top-1 { color: var(--gold); }
+    .rank-num.top-2 { color: var(--silver); }
+    .rank-num.top-3 { color: var(--bronze); }
+
+    .rank-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      margin: 0 14px;
+      background: #252538;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+
+    .rank-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .rank-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rank-bar {
+      width: 140px;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 2px;
+      margin-top: 5px;
+      overflow: hidden;
+    }
+
+    .rank-bar-fill {
+      height: 100%;
+      background: var(--accent-purple);
+      border-radius: 2px;
+    }
+
+    .rank-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .rank-level {
+      color: var(--accent-light);
+      font-weight: 700;
+    }
+
+    .rank-dot {
+      color: #6c5ce7;
+      font-size: 0.8rem;
+    }
+
+    .rank-xp {
+      color: #b2bec3;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    footer a {
+      color: var(--accent-light);
+      text-decoration: none;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #141422;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 26px;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      animation: modalFadeIn 0.25s ease-out;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: var(--text-muted);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .profile-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-purple);
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 16px rgba(138, 43, 226, 0.4);
+    }
+
+    .profile-titles {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .profile-username {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-tag {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .ranks-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .rank-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .rank-box-title {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .rank-box-val {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--accent-light);
+    }
+
+    .rank-box-val.gold { color: var(--gold); }
+    .rank-box-val.silver { color: var(--silver); }
+    .rank-box-val.bronze { color: var(--bronze); }
+
+    .level-progress-section {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .level-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .level-badge {
+      background: linear-gradient(135deg, var(--accent-purple), #7928ca);
+      padding: 4px 12px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .level-percent {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .modal-progress-bar {
+      width: 100%;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 5px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .modal-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-purple), #ff0080);
+      border-radius: 5px;
+      transition: width 0.3s;
+    }
+
+    .level-sub-stats {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .stats-card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .stat-pill-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .stat-pill-val {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .roles-section {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+
+    .role-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .role-label {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .role-name-badge {
+      background: rgba(138, 43, 226, 0.2);
+      border: 1px solid rgba(138, 43, 226, 0.4);
+      color: var(--accent-light);
+      padding: 2px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 600px) {
+      .podium {
+        display: none;
+      }
+
+      .controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search-box {
+        max-width: 100%;
+      }
+
+      .rank-bar {
+        width: 90px;
+      }
+
+      .stats-card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .rewards-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, rgba(245, 197, 24, 0.15), rgba(138, 43, 226, 0.2));
+      border: 1px solid rgba(245, 197, 24, 0.35);
+      color: #ffd700;
+      font-family: var(--font);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .rewards-toggle-btn:hover {
+      background: linear-gradient(135deg, rgba(245, 197, 24, 0.28), rgba(138, 43, 226, 0.38));
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(245, 197, 24, 0.25);
+      color: #fff;
+    }
+
+    .rewards-modal-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .rewards-header-badge {
+      font-size: 2.2rem;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 10px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .rewards-modal-header h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .rewards-modal-header p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .rewards-modal-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 420px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .reward-item-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .reward-item-row:hover {
+      background: rgba(255, 255, 255, 0.06);
+      transform: translateX(4px);
+    }
+
+    .reward-lvl-pill {
+      background: linear-gradient(135deg, #69bfe0, #3289b5);
+      color: #d9f3fa;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 6px 14px;
+      border-radius: 10px;
+      min-width: 68px;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    .reward-role-name {
+      flex: 1;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .reward-boost-tag {
+      background: rgba(255, 189, 0, 0.15);
+      border: 1px solid rgba(255, 189, 0, 0.3);
+      color: #f5c518;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Tablica Wyników</h1>
+      <p id="serverSubtitle">Oficjalny ranking poziomów i aktywności serwera</p>
+      <div class="status-badge" id="liveStatus">
+        <span class="status-dot offline"></span> Sprawdzanie połączenia...
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('overall', this)">Ranking ogólny</button>
+        <button class="tab-btn" onclick="switchTab('monthly', this)">Ranking miesiąca</button>
+        <button class="tab-btn" onclick="switchTab('weekly', this)">Ranking tygodnia</button>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <button class="rewards-toggle-btn" onclick="openRewardsModal()">🎁 Nagrody za poziomy</button>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input type="text" id="searchInput" placeholder="Szukaj gracza..." oninput="handleSearch()">
+        </div>
+      </div>
+    </div>
+
+    <div class="podium" id="podiumArea"></div>
+
+    <div class="leaderboard-list" id="rankingList"></div>
+
+    <footer>
+      Ranking zasilany przez bota Discord • <a href="https://qozaworks.pl">qozaworks.pl</a>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="profileModal" onclick="handleBackdropClick(event)">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeProfileModal()">&times;</button>
+      <div class="profile-header">
+        <div class="profile-avatar" id="mAvatar"></div>
+        <div class="profile-titles">
+          <div class="profile-username" id="mName">User</div>
+          <div class="profile-tag" id="mTag">@user</div>
+        </div>
+      </div>
+
+      <div class="ranks-grid">
+        <div class="rank-box">
+          <div class="rank-box-title">🏆 Ogólny</div>
+          <div class="rank-box-val" id="mOverallRank">#1</div>
+        </div>
+        <div class="rank-box">
+          <div class="rank-box-title">🗓️ Miesiąc</div>
+          <div class="rank-box-val" id="mMonthlyRank">#1</div>
+        </div>
+        <div class="rank-box">
+          <div class="rank-box-title">📅 Tydzień</div>
+          <div class="rank-box-val" id="mWeeklyRank">#1</div>
+        </div>
+      </div>
+
+      <div class="level-progress-section">
+        <div class="level-header">
+          <span class="level-badge" id="mLevel">LVL 0</span>
+          <span class="level-percent" id="mPercent">0%</span>
+        </div>
+        <div class="modal-progress-bar">
+          <div class="modal-progress-fill" id="mBarFill" style="width: 0%"></div>
+        </div>
+        <div class="level-sub-stats">
+          <span id="mXpInLevel">XP: 0 / 0</span>
+          <span id="mMessagesNeeded">~0 wiadomości do awansu</span>
+        </div>
+      </div>
+
+      <div class="stats-card-grid">
+        <div class="stat-pill">
+          <div class="stat-pill-label">💎 Łączny XP</div>
+          <div class="stat-pill-val" id="mTotalXp">0 XP</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-pill-label">🌙 Ten miesiąc</div>
+          <div class="stat-pill-val" id="mMonthlyXp">+0 XP</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-pill-label">⚡ Ten tydzień</div>
+          <div class="stat-pill-val" id="mWeeklyXp">+0 XP</div>
+        </div>
+        <div class="stat-pill">
+          <div class="stat-pill-label">💬 Wiadomości</div>
+          <div class="stat-pill-val" id="mMessagesCount">0</div>
+        </div>
+      </div>
+
+      <div class="roles-section">
+        <div class="role-row">
+          <span class="role-label">Aktualna rola:</span>
+          <span class="role-name-badge" id="mCurrentRole">Brak</span>
+        </div>
+        <div class="role-row">
+          <span class="role-label">Następna nagroda:</span>
+          <span class="role-name-badge" id="mNextRole">Brak</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="rewardsModal" onclick="handleRewardsBackdropClick(event)">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeRewardsModal()">&times;</button>
+      <div class="rewards-modal-header">
+        <div class="rewards-header-badge">🎁</div>
+        <div>
+          <h2>Nagrody za Poziomy</h2>
+          <p>Zdobywaj poziomy na serwerze i odblokowuj wyjątkowe role oraz mnożniki XP!</p>
+        </div>
+      </div>
+      <div class="rewards-modal-list" id="rewardsModalList"></div>
+    </div>
+  </div>
+
+  <script>
+    const API_URL = '/api/leaderboard';
+
+    const sampleData = {
+      overall: [
+        { rank: 1, overallRank: 1, monthlyRank: 1, weeklyRank: 1, userId: "u1", name: "kazanek", level: 10, xp: "17.1K XP", totalXp: 17095, weeklyXp: 3778, monthlyXp: 1480, currentXp: 81, nextLevelXp: 4198, remainingXp: 4117, messagesCount: 167, messagesNeeded: 206, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.019, avatar: "" },
+        { rank: 2, overallRank: 2, monthlyRank: 2, weeklyRank: 2, userId: "u2", name: "stasiek0547", level: 10, xp: "17K XP", totalXp: 17057, weeklyXp: 1281, monthlyXp: 494, currentXp: 43, nextLevelXp: 4198, remainingXp: 4155, messagesCount: 65, messagesNeeded: 208, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.01, avatar: "" }
+      ],
+      monthly: [
+        { rank: 1, overallRank: 1, monthlyRank: 1, weeklyRank: 1, userId: "u1", name: "kazanek", level: 10, xp: "+1.5K XP", totalXp: 17095, weeklyXp: 3778, monthlyXp: 1480, currentXp: 81, nextLevelXp: 4198, remainingXp: 4117, messagesCount: 167, messagesNeeded: 206, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.019, avatar: "" },
+        { rank: 2, overallRank: 2, monthlyRank: 2, weeklyRank: 2, userId: "u2", name: "stasiek0547", level: 10, xp: "+494 XP", totalXp: 17057, weeklyXp: 1281, monthlyXp: 494, currentXp: 43, nextLevelXp: 4198, remainingXp: 4155, messagesCount: 65, messagesNeeded: 208, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.01, avatar: "" }
+      ],
+      weekly: [
+        { rank: 1, overallRank: 1, monthlyRank: 1, weeklyRank: 1, userId: "u1", name: "kazanek", level: 10, xp: "+3.8K XP", totalXp: 17095, weeklyXp: 3778, monthlyXp: 1480, currentXp: 81, nextLevelXp: 4198, remainingXp: 4117, messagesCount: 167, messagesNeeded: 206, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.019, avatar: "" },
+        { rank: 2, overallRank: 2, monthlyRank: 2, weeklyRank: 2, userId: "u2", name: "stasiek0547", level: 10, xp: "+1.3K XP", totalXp: 17057, weeklyXp: 1281, monthlyXp: 494, currentXp: 43, nextLevelXp: 4198, remainingXp: 4155, messagesCount: 65, messagesNeeded: 208, currentRole: "Świeżak", nextRole: "Weteran", nextRewardLevel: 15, ratio: 0.01, avatar: "" }
+      ]
+    };
+
+    const userDirectory = new Map();
+
+    function updateDirectory() {
+      ['overall', 'monthly', 'weekly'].forEach(p => {
+        const arr = sampleData[p] || [];
+        arr.forEach(u => {
+          if (!u || !u.userId) return;
+          const existing = userDirectory.get(u.userId) || {};
+          const merged = Object.assign({}, existing, u);
+          if (p === 'overall' && u.rank) merged.overallRank = u.rank;
+          if (p === 'monthly' && u.rank) merged.monthlyRank = u.rank;
+          if (p === 'weekly' && u.rank) merged.weeklyRank = u.rank;
+          if (u.currentXp !== undefined) merged.currentXp = u.currentXp;
+          if (u.nextLevelXp !== undefined) merged.nextLevelXp = u.nextLevelXp;
+          if (u.totalXp !== undefined) merged.totalXp = u.totalXp;
+          if (u.weeklyXp !== undefined) merged.weeklyXp = u.weeklyXp;
+          if (u.monthlyXp !== undefined) merged.monthlyXp = u.monthlyXp;
+          userDirectory.set(u.userId, merged);
+        });
+      });
+    }
+
+    updateDirectory();
+
+    let currentPeriod = 'overall';
+
+    function switchTab(period, el) {
+      currentPeriod = period;
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('searchInput').value = '';
+      render();
+    }
+
+    function formatNumber(num) {
+      return Number(num || 0).toLocaleString('pl-PL');
+    }
+
+    function render(filter = '') {
+      const data = sampleData[currentPeriod] || [];
+      const filtered = filter
+        ? data.filter(item => (item.name || '').toLowerCase().includes(filter.toLowerCase()))
+        : data;
+
+      const podiumArea = document.getElementById('podiumArea');
+      if (!filter && filtered.length >= 3) {
+        podiumArea.style.display = 'grid';
+        const second = filtered[1];
+        const first = filtered[0];
+        const third = filtered[2];
+        const getBadge = (item) => {
+          if (item.rank === 1) return '👑';
+          if (item.rank === 2) return '🥈';
+          if (item.rank === 3) return '🥉';
+          return '#' + item.rank;
+        };
+
+        podiumArea.innerHTML = `
+          <div class="podium-card second" onclick="openProfileModal('${second.userId}')">
+            <div class="podium-badge">${getBadge(second)}</div>
+            <div class="podium-avatar" style="${second.avatar ? `background-image:url('${second.avatar}')` : 'background:#4834d4'}"></div>
+            <div class="podium-name">@${second.name}</div>
+            <div class="podium-stats"><span>LVL ${second.level}</span> • ${second.xp}</div>
+          </div>
+          <div class="podium-card first" onclick="openProfileModal('${first.userId}')">
+            <div class="podium-badge">${getBadge(first)}</div>
+            <div class="podium-avatar" style="${first.avatar ? `background-image:url('${first.avatar}')` : 'background:#f0932b'}"></div>
+            <div class="podium-name">@${first.name}</div>
+            <div class="podium-stats"><span>LVL ${first.level}</span> • ${first.xp}</div>
+          </div>
+          <div class="podium-card third" onclick="openProfileModal('${third.userId}')">
+            <div class="podium-badge">${getBadge(third)}</div>
+            <div class="podium-avatar" style="${third.avatar ? `background-image:url('${third.avatar}')` : 'background:#6c5ce7'}"></div>
+            <div class="podium-name">@${third.name}</div>
+            <div class="podium-stats"><span>LVL ${third.level}</span> • ${third.xp}</div>
+          </div>
+        `;
+      } else {
+        podiumArea.style.display = 'none';
+      }
+
+      const list = document.getElementById('rankingList');
+      if (filtered.length === 0) {
+        list.innerHTML = `<div style="padding:40px;text-align:center;color:var(--text-muted)">Brak wyników do wyświetlenia</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => {
+        let numClass = '';
+        if (item.rank === 1) numClass = 'top-1';
+        if (item.rank === 2) numClass = 'top-2';
+        if (item.rank === 3) numClass = 'top-3';
+
+        const initial = (item.name || 'U').charAt(0).toUpperCase();
+        const avatarStyle = item.avatar
+          ? `background-image:url('${item.avatar}')`
+          : `background:#2d3436;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;`;
+
+        const curXp = Number(item.currentXp || 0);
+        const nextXp = Number(item.nextLevelXp || 0);
+        const ratio = nextXp > 0
+          ? Math.min(1, Math.max(0, curXp / nextXp))
+          : Math.min(1, Math.max(0, Number(item.ratio || 0)));
+        const percentVal = Math.round(ratio * 100);
+
+        const progressBarHtml = `
+          <div class="rank-bar" title="${percentVal}% do LVL ${(item.level || 0) + 1}">
+            <div class="rank-bar-fill" style="width:${Math.max(percentVal > 0 ? 3 : 0, percentVal)}%"></div>
+          </div>
+        `;
+
+        return `
+          <div class="rank-row" onclick="openProfileModal('${item.userId}')">
+            <div class="rank-num ${numClass}">${item.rank}</div>
+            <div class="rank-avatar" style="${avatarStyle}">${item.avatar ? '' : initial}</div>
+            <div class="rank-info">
+              <div class="rank-name" style="${item.rank === 1 ? 'color:var(--gold)' : ''}">@${item.name}</div>
+              ${progressBarHtml}
+            </div>
+            <div class="rank-meta">
+              <span class="rank-level">LVL ${item.level}</span>
+              <span class="rank-dot">•</span>
+              <span class="rank-xp">${item.xp}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function handleSearch() {
+      const q = document.getElementById('searchInput').value.trim();
+      render(q);
+    }
+
+    function openProfileModal(userId) {
+      const u = userDirectory.get(userId);
+      if (!u) return;
+
+      const modal = document.getElementById('profileModal');
+      const mAvatar = document.getElementById('mAvatar');
+      const mName = document.getElementById('mName');
+      const mTag = document.getElementById('mTag');
+
+      if (u.avatar) {
+        mAvatar.style.backgroundImage = `url('${u.avatar}')`;
+        mAvatar.textContent = '';
+      } else {
+        mAvatar.style.backgroundImage = 'none';
+        mAvatar.style.backgroundColor = '#6c5ce7';
+        mAvatar.style.display = 'flex';
+        mAvatar.style.alignItems = 'center';
+        mAvatar.style.justifyContent = 'center';
+        mAvatar.style.fontSize = '2rem';
+        mAvatar.style.fontWeight = 'bold';
+        mAvatar.textContent = (u.name || 'U').charAt(0).toUpperCase();
+      }
+
+      mName.textContent = '@' + (u.name || 'Użytkownik');
+      mTag.textContent = (u.displayName || u.name || '') + (u.userId ? ` • ID: ${u.userId}` : '');
+
+      const setRankVal = (elId, r) => {
+        const el = document.getElementById(elId);
+        if (!r) {
+          el.textContent = '-';
+          el.className = 'rank-box-val';
+          return;
+        }
+        el.textContent = '#' + r;
+        el.className = 'rank-box-val' + (r === 1 ? ' gold' : r === 2 ? ' silver' : r === 3 ? ' bronze' : '');
+      };
+
+      setRankVal('mOverallRank', u.overallRank);
+      setRankVal('mMonthlyRank', u.monthlyRank);
+      setRankVal('mWeeklyRank', u.weeklyRank);
+
+      document.getElementById('mLevel').textContent = `LVL ${u.level || 0}`;
+
+      const curXp = Number(u.currentXp || 0);
+      const nextXp = Number(u.nextLevelXp || 0);
+      let pct = 0;
+      if (nextXp > 0) {
+        pct = Math.min(100, Math.max(0, Math.round((curXp / nextXp) * 100)));
+      } else if (u.level > 0) {
+        pct = 100;
+      }
+
+      document.getElementById('mPercent').textContent = `${pct}%`;
+      document.getElementById('mBarFill').style.width = `${Math.max(pct > 0 ? 3 : 0, pct)}%`;
+
+      document.getElementById('mXpInLevel').textContent = `XP: ${formatNumber(curXp)} / ${formatNumber(nextXp)}`;
+      document.getElementById('mMessagesNeeded').textContent = `~${u.messagesNeeded || 0} wiadomości do LVL ${(u.level || 0) + 1}`;
+
+      document.getElementById('mTotalXp').textContent = `${formatNumber(u.totalXp || 0)} XP`;
+      document.getElementById('mMonthlyXp').textContent = `+${formatNumber(u.monthlyXp || 0)} XP`;
+      document.getElementById('mWeeklyXp').textContent = `+${formatNumber(u.weeklyXp || 0)} XP`;
+      document.getElementById('mMessagesCount').textContent = formatNumber(u.messagesCount || 0);
+
+      document.getElementById('mCurrentRole').textContent = u.currentRole || 'Brak';
+      document.getElementById('mNextRole').textContent = u.nextRole && u.nextRole !== 'Brak'
+        ? `${u.nextRole} (na LVL ${u.nextRewardLevel || '?'})`
+        : 'Wszystkie odblokowane';
+
+      modal.classList.add('open');
+    }
+
+    function closeProfileModal() {
+      document.getElementById('profileModal').classList.remove('open');
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target && e.target.id === 'profileModal') {
+        closeProfileModal();
+      }
+    }
+
+    let serverRewards = [
+      { level: 5, roleName: "Świeżak", roleColor: "#54c98b", boost: 1.5 },
+      { level: 10, roleName: "Bywalec", roleColor: "#3498db", boost: null },
+      { level: 20, roleName: "Weteran", roleColor: "#9b59b6", boost: null },
+      { level: 30, roleName: "Mistrz", roleColor: "#e67e22", boost: null },
+      { level: 40, roleName: "Legenda", roleColor: "#e74c3c", boost: null },
+      { level: 100, roleName: "Bóg Serwera", roleColor: "#f1c40f", boost: 2.0 }
+    ];
+
+    function renderRewards() {
+      const container = document.getElementById('rewardsModalList');
+      if (!container) return;
+      if (!serverRewards || serverRewards.length === 0) {
+        container.innerHTML = '<div style="color:var(--text-muted);text-align:center;padding:20px;">Brak skonfigurowanych nagród na serwerze.</div>';
+        return;
+      }
+      container.innerHTML = serverRewards.map(r => {
+        const boostHtml = r.boost && r.boost > 1 ? `<div class="reward-boost-tag">⚡ ${r.boost}x XP</div>` : '';
+        return `
+          <div class="reward-item-row">
+            <div class="reward-lvl-pill">LVL ${r.level}</div>
+            <div class="reward-role-name" style="color: ${r.roleColor || '#ffffff'}">
+              <span style="opacity:0.65;font-weight:normal;">@</span>${r.roleName || 'Rola'}
+            </div>
+            ${boostHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openRewardsModal() {
+      renderRewards();
+      document.getElementById('rewardsModal').classList.add('open');
+    }
+
+    function closeRewardsModal() {
+      document.getElementById('rewardsModal').classList.remove('open');
+    }
+
+    function handleRewardsBackdropClick(e) {
+      if (e.target && e.target.id === 'rewardsModal') {
+        closeRewardsModal();
+      }
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProfileModal();
+        closeRewardsModal();
+      }
+    });
+
+    async function fetchLeaderboard() {
+      const statusEl = document.getElementById('liveStatus');
+      try {
+        const response = await fetch(API_URL);
+        if (!response.ok) throw new Error('Błąd HTTP ' + response.status);
+        const data = await response.json();
+
+        if (Array.isArray(data.overall) && data.overall.length > 0) sampleData.overall = data.overall;
+        if (Array.isArray(data.monthly) && data.monthly.length > 0) sampleData.monthly = data.monthly;
+        if (Array.isArray(data.weekly) && data.weekly.length > 0) sampleData.weekly = data.weekly;
+        if (Array.isArray(data.rewards) && data.rewards.length > 0) {
+          serverRewards = data.rewards;
+          renderRewards();
+        }
+
+        updateDirectory();
+
+        if (data.serverName) {
+          const sub = document.getElementById('serverSubtitle');
+          if (sub) sub.textContent = `Oficjalny ranking serwera ${data.serverName}`;
+        }
+
+        if (statusEl) {
+          statusEl.innerHTML = '<span class="status-dot online"></span> Na żywo z bota';
+        }
+      } catch (e) {
+        if (statusEl) {
+          statusEl.innerHTML = '<span class="status-dot offline"></span> Tryb demonstracyjny (brak połączenia z API)';
+        }
+      }
+      render(document.getElementById('searchInput').value.trim());
+    }
+
+    fetchLeaderboard();
+    setInterval(fetchLeaderboard, 30000);
+  </script>
+</body>
+</html>
