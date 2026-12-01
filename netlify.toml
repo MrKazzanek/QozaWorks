@@ -1,5 +1,5 @@
 [[redirects]]
   from = "/api/leaderboard"
-  to = "http://83.168.94.245:3000/api/leaderboard"
+  to = "http://83.168.94.245:40046/api/leaderboard"
   status = 200
   force = true
