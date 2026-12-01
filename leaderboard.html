@@ -748,9 +748,7 @@
     <header>
       <h1>Tablica Wyników</h1>
       <p id="serverSubtitle">Oficjalny ranking poziomów i aktywności serwera</p>
-      <div class="status-badge" id="liveStatus">
-        <span class="status-dot offline"></span> Sprawdzanie połączenia...
-      </div>
+      
     </header>
 
     <div class="controls">
@@ -1176,7 +1174,7 @@
         }
       } catch (e) {
         if (statusEl) {
-          statusEl.innerHTML = '(brak połączenia z API)';
+          statusEl.innerHTML = '';
         }
       }
       render(document.getElementById('searchInput').value.trim());
