@@ -11,7 +11,7 @@ To add a custom category, create a `categories.json` file in the `data/` folder 
 
 The `categories.json` file contains an array of objects, each defining a single category.
 
-Example file contents showing the program's default categories:
+Below is an example showing the program's default categories:
 
     [
         {
@@ -44,8 +44,9 @@ Example file contents showing the program's default categories:
 
 | Key | Description |
 | --- | --- |
-| `id` | A unique text-based category identifier. It is used to assign blocks to their respective categories. It should not be duplicated within the category list. |
+| `id` | A unique text-based category identifier. It is used to assign blocks to their respective categories. It must not be duplicated within the category list. |
 | `name` | The category name displayed in the block inventory. |
+| `visible` | Determines whether the category is visible in the inventory. Setting this to `false` hides the category. |
 
 ### Adding a Custom Category
 
@@ -58,16 +59,25 @@ Example:
         "name": "Decoration"
     }
 
+You can also hide a category by adding the `visible` key and setting its value to `false`:
+
+    {
+        "id": "decoration",
+        "name": "Decoration",
+        "visible": false
+    }
+
 **Important Information:**
 
 - Each category must have a unique `id`.
-- The category identifier (`id`) is used in block JSON files to assign them to the appropriate categories through the `categories` key.
+- The category identifier (`id`) is used in block JSON files to assign blocks to the appropriate categories through the `categories` key.
 - The order of categories in the JSON file matters. The higher a category appears in the code, the higher it will be displayed in the inventory category list.
-- You can also edit existing categories by changing their `name` or other properties while keeping their original `id`. This ensures that blocks assigned to those categories will remain in them.
+- The `visible` key is optional. Setting it to `false` hides the category from the inventory.
+- You can also edit existing categories by changing their `name` or `visible` values while keeping their original `id`. This ensures that blocks assigned to those categories will remain in them.
 
 ### Editing Existing Categories
 
-You do not need to create new identifiers to rename an existing category. Simply use its current `id` and change the `name` value.
+You do not need to create new identifiers to change the name or visibility of an existing category. Simply use its current `id` and modify the relevant values.
 
 For example, to rename the `nature` category to `Plants`, use:
 
@@ -76,4 +86,12 @@ For example, to rename the `nature` category to `Plants`, use:
         "name": "Plants"
     }
 
-This allows you to customize category names and their order to suit your AssetsPack.
+You can also hide this category:
+
+    {
+        "id": "nature",
+        "name": "Plants",
+        "visible": false
+    }
+
+This allows you to customize category names, visibility, and order to suit your AssetsPack.
