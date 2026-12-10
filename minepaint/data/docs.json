@@ -1,13 +1,13 @@
 {
-  "defaultVersion": "Alp-Y26R02",
+  "defaultVersion": "Bt-Y26R01",
   "versions": [
-    "Alp-Y26R02",
+    "Bt-Y26R01",
     "Alp-Y26R01",
     "Alp-Y25R02",
     "Alp-Y25R01"
   ],
   "content": {
-    "Alp-Y26R02": [
+    "Bt-Y26R01": [
       {
         "category": "Getting Started",
         "pages": [
