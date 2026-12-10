@@ -155,6 +155,11 @@
             "title": "Create Own Block",
             "id": "create-own-block",
             "file": "content/docs/Alp-Y26R02/create-own-block.md"
+          },
+          {
+            "title": "Create Own Block Category",
+            "id": "create-own-block-category",
+            "file": "content/docs/Bt-Y26R01/create-own-block-category.md"
           }
         ]
       }

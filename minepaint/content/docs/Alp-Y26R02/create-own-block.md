@@ -1,4 +1,3 @@
-
 # Create Own Block
 
 To add a custom block, create a JSON file in the `data/blocks/` folder of your AssetsPack, giving it a name that matches the block's identifier:
@@ -24,7 +23,6 @@ The block JSON file allows you to define its basic properties, appearance, textu
 | `id` | A unique text-based block identifier (namespace) used by the program to recognize the block. It must not contain spaces. |
 | `name` | The name of the block displayed in the program, including in the inventory. |
 | `visible` | Determines whether the block is visible in the inventory. |
-| `pixelated` | Determines whether the texture uses Pixel Perfect mode. Setting this to `false` disables this mode. |
 | `categories` | An array of category identifiers to which the block should be assigned. For more information, see the **Categories** section. |
 | `texture` | An array of objects defining the block's texture and its individual layers. Allows you to specify properties such as texture path, tinting, transparency, rotation, flipping, and brightness. |
 | `variants` | An array of objects defining block variants. Each variant can have its own identifier, name, and texture. For more information, see the **Variants** section. |
@@ -36,7 +34,6 @@ Below is an example of a block configuration using the available properties, mul
     {
         "id": "example_block",
         "name": "Example Block",
-        "pixelated": false,
         "categories": [
             "nature",
             "building"
