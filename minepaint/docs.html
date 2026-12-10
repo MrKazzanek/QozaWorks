@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MinePaint Documentation — QozaWorks</title>
+  <meta name="description" content="Official versioned Markdown documentation for MinePaint tools, canvas workflow, keyboard shortcuts, and AssetsPacks development.">
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" id="docs-sidebar">
+      <div>
+        <label for="docs-version-select" class="docs-version-label">Documentation Version</label>
+        <select id="docs-version-select" class="docs-version-select"></select>
+      </div>
+
+      <div class="docs-search-wrap">
+        <div class="docs-search-input-box">
+          <i class="fa-solid fa-magnifying-glass" style="color:var(--text-gray);font-size:0.85rem;"></i>
+          <input type="text" id="docs-search-input" placeholder="Search docs (Ctrl+K)..." autocomplete="off">
+        </div>
+        <div class="docs-search-results" id="docs-search-results"></div>
+      </div>
+
+      <nav id="docs-nav"></nav>
+    </aside>
+
+    <main class="docs-main" id="docs-main">
+      <div class="docs-toolbar">
+        <div class="docs-breadcrumbs" id="docs-breadcrumbs"></div>
+        <button type="button" class="btn btn-outline-dark btn-sm docs-mobile-toggle" id="docs-mobile-toggle">
+          <i class="fa-solid fa-bars"></i> Docs Menu
+        </button>
+      </div>
+
+      <div id="docs-version-banner"></div>
+
+      <article class="md-prose" id="docs-content">
+        <p>Loading documentation...</p>
+      </article>
+
+      <div class="article-footer-nav" id="docs-footer-nav"></div>
+    </main>
+
+    <aside class="docs-toc-col">
+      <div class="toc-panel" id="docs-toc"></div>
+    </aside>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/site-shell.js"></script>
+  <script src="js/markdown-renderer.js"></script>
+  <script src="js/docs.js"></script>
+</body>
+</html>

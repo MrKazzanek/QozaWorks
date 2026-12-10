@@ -1,0 +1,286 @@
+{
+  "articles": [
+    {
+      "id": "eg-y26b01",
+      "version": "Eg-Y26B01",
+      "title": "MinePaint Special Event Eg-Y26B01",
+      "type": "Special Event",
+      "badgeStyle": "event",
+      "date": "2026-04-03",
+      "displayDate": "April 3, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Special Easter holiday release adding Plain Egg, Egg Decoration blockstates, Chicken Block, and temporary EggPaint UI styling.",
+      "tags": [
+        "Special Event",
+        "Seasonal",
+        "Blocks"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/jhhshaeychp0cv1/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/eg-y26b01.md"
+    },
+    {
+      "id": "bt-y26r01",
+      "version": "Bt-Y26R01",
+      "title": "MinePaint Beta Release Bt-Y26R01",
+      "type": "Beta Release",
+      "badgeStyle": "beta",
+      "date": "2026-04-02",
+      "displayDate": "April 2, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "The first official Beta release! Introduces the Main Menu, Splash Screen, Canvas Zoom & Pan, Bucket Tool, Procedural Coloring, DiaxUI v1.3, massive block expansion, and AssetsPacks v1.",
+      "tags": [
+        "Beta",
+        "DiaxUI v1.3",
+        "AssetsPacks",
+        "Zoom & Pan",
+        "Bucket Tool"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/t9t8t0q73jgypgx/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/bt-y26r01.md"
+    },
+    {
+      "id": "bt-y26rc02",
+      "version": "Bt-Y26RC02",
+      "type": "Release Candidate",
+      "badgeStyle": "rc",
+      "date": "2026-03-29",
+      "displayDate": "March 29, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Second Release Candidate for Beta 1, bringing DiaxUI v1.2 redesigned AssetsPack tiles, texture normalization fixes, and Hotbar refresh improvements.",
+      "tags": [
+        "Release Candidate",
+        "DiaxUI v1.2",
+        "Bug Fixes"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/yyg5wsk70mw12in/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/bt-y26rc02.md",
+      "title": ""
+    },
+    {
+      "id": "bt-y26rc01",
+      "version": "Bt-Y26RC01",
+      "type": "Release Candidate",
+      "badgeStyle": "rc",
+      "date": "2026-03-29",
+      "displayDate": "March 29, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "First Beta Release Candidate adding direct .zip AssetsPack loading alongside stability fixes for Round Brush sizes and Custom Background HEX inputs.",
+      "tags": [
+        "Release Candidate",
+        "AssetsPacks",
+        "Bug Fixes"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/k325dkd8bhse0kt/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/bt-y26rc01.md",
+      "title": ""
+    },
+    {
+      "id": "alp-y26r02",
+      "version": "Alp-Y26R02",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2026-03-27",
+      "displayDate": "March 27, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Final Alpha release concluding the Alpha phase with DiaxUI v1.1, Brush Shapes, Object Management Window, Grid & Rulers, Save As, and Experimental AssetsPacks.",
+      "tags": [
+        "Alpha",
+        "DiaxUI v1.1",
+        "AssetsPacks",
+        "Objects"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/7pg7g00q251q2o5/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/alp-y26r02.md",
+      "title": ""
+    },
+    {
+      "id": "alp-y26r01",
+      "version": "Alp-Y26R01",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2026-03-22",
+      "displayDate": "March 22, 2026",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Major Alpha update introducing the DiaxUI interface, Sun & Moon Object System, Weather & Time controls, Brush Size, and dozens of new natural blocks.",
+      "tags": [
+        "Alpha",
+        "DiaxUI",
+        "Weather",
+        "Time"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/c6r85hke2drqmqj/MinePaint_Installer.exe/file",
+      "file": "content/changelogs/alp-y26r01.md",
+      "title": ""
+    },
+    {
+      "id": "alp-y25r02",
+      "version": "Alp-Y25R02",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2025-12-07",
+      "displayDate": "December 7, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "The Big Alpha Return! Introduces the multi-layer system, custom canvas resizing up to 300×300, Smart Hotbar, overhauled Inventory, and data-driven JSON blocks.",
+      "tags": [
+        "Alpha",
+        "Layers",
+        "Hotbar",
+        "Data-Driven"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/dh2i5ihcezpq6zi/MinePaint-Installer.exe/file",
+      "file": "content/changelogs/alp-y25r02.md",
+      "title": ""
+    },
+    {
+      "id": "alp-y25r01",
+      "version": "Alp-Y25R01",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2025-12-06",
+      "displayDate": "December 6, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Complete rebuild on the Godot Engine with a new year-based versioning scheme, smooth performance, and foundational .mcpaint project saving.",
+      "tags": [
+        "Alpha",
+        "Godot Engine",
+        "Rebuilt"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/fe73pe9o5jmmqsy/MinePaint.exe/file",
+      "file": "content/changelogs/alp-y25r01.md",
+      "title": ""
+    },
+    {
+      "id": "v1-0",
+      "version": "1.0",
+      "type": "Full Release",
+      "badgeStyle": "release",
+      "date": "2025-07-29",
+      "displayDate": "July 29, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Legacy Python/PyGame Full Release featuring Ice Simple UI, Layer System, Sun & Moon objects, and Weather effects.",
+      "tags": [
+        "Legacy",
+        "PyGame",
+        "Full Release"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v1-0.md",
+      "title": ""
+    },
+    {
+      "id": "v0-4-0",
+      "version": "0.4.0",
+      "type": "Feature Update",
+      "badgeStyle": "feature",
+      "date": "2025-03-19",
+      "displayDate": "March 19, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Added Moss blocks, Pale Oak variants, Quick Block Selection (1–9), Loading Screen, and Clear Canvas confirmation.",
+      "tags": [
+        "Legacy",
+        "Blocks",
+        "UX"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-4-0.md"
+    },
+    {
+      "id": "v0-3-1",
+      "version": "0.3.1",
+      "type": "Patch",
+      "badgeStyle": "patch",
+      "date": "2025-03-17",
+      "displayDate": "March 17, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Optimization and technical cleanup, refactored quick access inventory logic, and fixed UI disappearing bug.",
+      "tags": [
+        "Legacy",
+        "Patch",
+        "Optimization"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-3-1.md"
+    },
+    {
+      "id": "v0-3-0",
+      "version": "0.3.0",
+      "type": "Feature Update",
+      "badgeStyle": "feature",
+      "date": "2025-03-16",
+      "displayDate": "March 16, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Introduced Stones, Ores, Deepslate, Bedrock, Lava, categorized Block List, and Day/Night toggle.",
+      "tags": [
+        "Legacy",
+        "Blocks",
+        "Day/Night"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-3-0.md"
+    },
+    {
+      "id": "v0-2-x",
+      "version": "0.2.1 - 0.2.2",
+      "type": "Patch",
+      "badgeStyle": "patch",
+      "date": "2025-03-16",
+      "displayDate": "March 15–16, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Resolved brush size resetting, daytime air block glitch at night, and inventory toggle key issues.",
+      "tags": [
+        "Legacy",
+        "Patch",
+        "Bug Fixes"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-2-x.md"
+    },
+    {
+      "id": "v0-2-0",
+      "version": "0.2.0",
+      "type": "Feature Update",
+      "badgeStyle": "feature",
+      "date": "2025-03-15",
+      "displayDate": "March 15, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Expanded early block palette with Podzol, Mycelium, Dirt variants, Sandstones, Leaves, Cactus, and Water.",
+      "tags": [
+        "Legacy",
+        "Blocks"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-2-0.md"
+    },
+    {
+      "id": "v0-1-0",
+      "version": "0.1.0",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2025-03-15",
+      "displayDate": "March 15, 2025",
+      "author": "MrKazanek",
+      "coverImage": null,
+      "summary": "Initial MinePaint prototype release establishing the core 2D block canvas and basic drawing loop.",
+      "tags": [
+        "Legacy",
+        "Initial Release"
+      ],
+      "downloadUrl": null,
+      "file": "content/changelogs/v0-1-0.md"
+    }
+  ]
+}

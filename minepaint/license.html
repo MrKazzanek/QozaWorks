@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>License & Terms — MinePaint by QozaWorks</title>
+  <meta name="description" content="Software license, AssetsPacks terms, and non-affiliation notice for MinePaint by QozaWorks.">
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-subtle">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-eyebrow" style="background:rgba(59,133,38,0.25);color:#6ee755;"><i class="fa-solid fa-scale-balanced"></i> Legal</span>
+          <h1 class="page-hero-title">MinePaint Software License</h1>
+          <p class="page-hero-desc">End User License terms, AssetsPacks distribution rules, and trademark notices for MinePaint by QozaWorks.</p>
+        </div>
+        <a href="download.html" class="btn btn-outline-light">
+          <i class="fa-solid fa-download"></i> Back to Downloads
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="article-body-card md-prose" style="max-width:900px;margin:0 auto;">
+          <h1>End User License Agreement (EULA)</h1>
+          <p><strong>Effective Date:</strong> <span id="license-year">2026</span> &bull; <strong>Licensor:</strong> QozaWorks</p>
+
+          <div class="callout callout-info">
+            <div class="callout-head"><i class="fa-solid fa-circle-info"></i><span>Non-Affiliation Notice</span></div>
+            <div class="callout-body">
+              <p><strong>MinePaint is not an official Minecraft product and is not approved by or associated with Mojang Studios or Microsoft Corporation.</strong> All Minecraft trademarks, block names, and related intellectual property belong to their respective owners.</p>
+            </div>
+          </div>
+
+          <h2>1. Grant of License</h2>
+          <p>QozaWorks grants you a free, non-exclusive, non-transferable, revocable license to download, install, and use the <strong>MinePaint</strong> desktop software for personal, educational, and creative purposes on compatible Windows systems.</p>
+
+          <h2>2. Restrictions</h2>
+          <p>Unless explicitly authorized in writing by QozaWorks, you may not:</p>
+          <ul>
+            <li>Sell, rent, lease, or redistribute commercial copies of the MinePaint installer or executable without permission.</li>
+            <li>Decompile, reverse-engineer, or redistribute modified versions of the MinePaint binary claiming to be official QozaWorks releases.</li>
+            <li>Use the MinePaint or QozaWorks name and logo in a way that implies official endorsement of third-party products.</li>
+          </ul>
+
+          <h2>3. User Creations &amp; Exports</h2>
+          <p>All artwork, panoramas, schematics, <code>.mcpaint</code> project files, and exported <code>.png</code> images you create using MinePaint belong to you. You are free to share, publish, or use your exported artwork across your own projects.</p>
+
+          <h2>4. AssetsPacks &amp; Community Content</h2>
+          <p>Creators may build and distribute free AssetsPacks compatible with MinePaint. By submitting an AssetsPack to <strong>AssetsHub</strong>, you confirm that:</p>
+          <ul>
+            <li>You own the rights to the textures and metadata included in your pack, or hold permission to distribute them.</li>
+            <li>Your AssetsPack contains no malicious files, scripts, or misleading metadata.</li>
+            <li>QozaWorks may host, preview, or delist AssetsHub entries at its discretion to keep the community safe.</li>
+          </ul>
+
+          <h2>5. Disclaimer of Warranty</h2>
+          <p>MinePaint is provided <strong>"AS IS"</strong> without warranties of any kind, express or implied, including fitness for a particular purpose or uninterrupted operation. Always keep backups of important <code>.mcpaint</code> project files, especially when testing Alpha or Release Candidate builds.</p>
+
+          <h2>6. Contact</h2>
+          <p>For licensing questions, takedown requests, or official inquiries, please visit the <a href="index.html#contact">Contact section</a> on the home page.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/site-shell.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      await window.MinePaintUI.initShell();
+      const yearEl = document.getElementById('license-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

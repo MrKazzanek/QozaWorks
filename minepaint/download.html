@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download MinePaint — QozaWorks</title>
+  <meta name="description" content="Download the latest and archived Windows releases of MinePaint, view system requirements, and read release changelogs.">
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <span class="section-eyebrow" style="background:rgba(59,133,38,0.25);color:#6ee755;"><i class="fa-solid fa-download"></i> Releases</span>
+          <h1 class="page-hero-title">Download MinePaint</h1>
+          <p class="page-hero-desc">Get the newest official build for Windows or browse every archived version with full release badges and changelogs.</p>
+        </div>
+        <a href="docs.html?page=install" class="btn btn-outline-light">
+          <i class="fa-solid fa-book-open"></i> Installation Guide
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:24px;">
+          <span class="section-eyebrow"><i class="fa-solid fa-star"></i> Recommended Build</span>
+          <h2 class="section-title">Latest Version</h2>
+        </div>
+        <div id="latest-release-container"></div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="requirements">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-microchip"></i> Specifications</span>
+          <h2 class="section-title text-white">Minimum & Recommended Requirements</h2>
+          <p class="section-desc">Verify your Windows environment before installing MinePaint.</p>
+        </div>
+        <div class="requirements-grid" id="download-requirements-grid"></div>
+      </div>
+    </section>
+
+    <section class="section bg-subtle">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:28px;">
+          <span class="section-eyebrow"><i class="fa-solid fa-clock-rotate-left"></i> Archive</span>
+          <h2 class="section-title">All Versions</h2>
+          <p class="section-desc">Every older release includes its build type badge, release date, and direct changelog article link.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="release-type-filters"></div>
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="release-search" placeholder="Search version or features...">
+          </div>
+        </div>
+
+        <div class="releases-grid" id="older-releases-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/site-shell.js"></script>
+  <script src="js/download.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+  "latest": "Eg-Y26B01",
+  "releases": [
+    {
+      "version": "Eg-Y26B01",
+      "title": "Version Eg-Y26B01",
+      "type": "Special Event",
+      "badgeStyle": "event",
+      "date": "2026-04-03",
+      "displayDate": "April 3, 2026",
+      "summary": "Special Easter holiday release introducing Plain Egg, patterned Egg Decoration blocks, Chicken Block, and EggPaint seasonal styling.",
+      "downloadUrl": "https://www.mediafire.com/file/jhhshaeychp0cv1/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "eg-y26b01"
+    },
+    {
+      "version": "Bt-Y26R01",
+      "title": "Version Bt-Y26R01",
+      "type": "Beta Release",
+      "badgeStyle": "beta",
+      "date": "2026-04-02",
+      "displayDate": "April 2, 2026",
+      "summary": "First official Beta milestone introducing the Main Menu, Splash Screen, Canvas Zooming & Panning, Bucket Tool, Procedural Block Coloring, DiaxUI v1.3, new blocks, and production-ready AssetsPacks.",
+      "downloadUrl": "https://www.mediafire.com/file/t9t8t0q73jgypgx/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "bt-y26r01"
+    },
+    {
+      "version": "Bt-Y26RC02",
+      "title": "Version Bt-Y26RC02",
+      "type": "Release Candidate",
+      "badgeStyle": "rc",
+      "date": "2026-03-29",
+      "displayDate": "March 29, 2026",
+      "summary": "Second Beta Release Candidate introducing DiaxUI v1.2 AssetsPack tiles and texture normalization fixes.",
+      "downloadUrl": "https://www.mediafire.com/file/yyg5wsk70mw12in/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "bt-y26rc02"
+    },
+    {
+      "version": "Bt-Y26RC01",
+      "title": "Version Bt-Y26RC01",
+      "type": "Release Candidate",
+      "badgeStyle": "rc",
+      "date": "2026-03-29",
+      "displayDate": "March 29, 2026",
+      "summary": "First Beta Release Candidate adding .zip AssetsPack support and round brush & color picker fixes.",
+      "downloadUrl": "https://www.mediafire.com/file/k325dkd8bhse0kt/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "bt-y26rc01"
+    },
+    {
+      "version": "Alp-Y26R02",
+      "title": "Version Alp-Y26R02",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2026-03-27",
+      "displayDate": "March 27, 2026",
+      "summary": "Final Alpha release introducing DiaxUI v1.1, Brush Shapes, Object Management Window, Grid & Rulers, and experimental AssetsPacks.",
+      "downloadUrl": "https://www.mediafire.com/file/7pg7g00q251q2o5/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "alp-y26r02"
+    },
+    {
+      "version": "Alp-Y26R01",
+      "title": "Version Alp-Y26R01",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2026-03-22",
+      "displayDate": "March 22, 2026",
+      "summary": "Major Alpha update with DiaxUI, Object System (Sun & Moon), Weather & Time controls, Tool Size, and keyboard shortcuts.",
+      "downloadUrl": "https://www.mediafire.com/file/c6r85hke2drqmqj/MinePaint_Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "alp-y26r01"
+    },
+    {
+      "version": "Alp-Y25R02",
+      "title": "Version Alp-Y25R02",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2025-12-07",
+      "displayDate": "December 7, 2025",
+      "summary": "Layer System, custom canvas sizes up to 300×300, Smart Hotbar, overhauled Inventory, and data-driven blocks.",
+      "downloadUrl": "https://www.mediafire.com/file/dh2i5ihcezpq6zi/MinePaint-Installer.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "alp-y25r02"
+    },
+    {
+      "version": "Alp-Y25R01",
+      "title": "Version Alp-Y25R01",
+      "type": "Alpha",
+      "badgeStyle": "alpha",
+      "date": "2025-12-06",
+      "displayDate": "December 6, 2025",
+      "summary": "Rebuilt from scratch on the Godot engine with a new versioning scheme and core drawing workflow.",
+      "downloadUrl": "https://www.mediafire.com/file/fe73pe9o5jmmqsy/MinePaint.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Standalone Executable (.exe)",
+      "changelogId": "alp-y25r01"
+    }
+  ]
+}

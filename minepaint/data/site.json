@@ -1,0 +1,213 @@
+{
+  "brand": {
+    "name": "MinePaint",
+    "studioName": "QozaWorks",
+    "heroTitle": "Create. Build.",
+    "heroHighlight": "Paint.",
+    "heroBadgeSuffix": "Available",
+    "heroLearnMoreLabel": "Learn More",
+    "heroDownloadLabel": "Download Now",
+    "subtitle": "The ultimate tool for drawing 2D images, panoramas, and schematics using blocks. Bridge the gap between imagination and blocky reality.",
+    "logo": "logo.png",
+    "favicon": "app_icon.png",
+    "heroBackground": "PanoramaLasUpdate.png",
+    "footerDisclaimer": "MinePaint is not affiliated with Mojang Studios."
+  },
+  "about": {
+    "title": "What is MinePaint?",
+    "paragraphs": [
+      "MinePaint is a dedicated desktop application designed for crafting 2D block art, panoramic scenes, architectural floor plans, and build blueprints using Minecraft-inspired blocks.",
+      "Powered by a lightweight Godot engine core, multi-layer canvas management, procedural block coloring, and extensible AssetsPacks, MinePaint gives digital builders a fast and focused creative canvas."
+    ],
+    "highlights": [
+      {
+        "icon": "fa-layer-group",
+        "label": "Multi-Layer Canvas"
+      },
+      {
+        "icon": "fa-cubes",
+        "label": "Custom AssetsPacks"
+      },
+      {
+        "icon": "fa-palette",
+        "label": "Procedural Coloring"
+      },
+      {
+        "icon": "fa-image",
+        "label": "Instant PNG Export"
+      }
+    ]
+  },
+  "features": {
+    "title": "Tools & Features",
+    "description": "Everything you need to sketch, layer, color, and export your block creations.",
+    "tools": [
+      {
+        "icon": "fa-arrow-pointer",
+        "name": "None",
+        "description": "Navigate the canvas freely without accidentally modifying it."
+      },
+      {
+        "icon": "fa-arrows-up-down-left-right",
+        "name": "Select & Move",
+        "description": "Select and move areas, then manage them by copying, pasting, or deleting selections."
+      },
+      {
+        "icon": "fa-pen",
+        "name": "Pen",
+        "description": "Draw blocks precisely with adjustable square or round brush sizes from 1 to 64."
+      },
+      {
+        "icon": "fa-spray-can",
+        "name": "Spray",
+        "description": "Paint with a spray effect, adjusting its density and spray speed."
+      },
+      {
+        "icon": "fa-fill-drip",
+        "name": "Fill & Bucket",
+        "description": "Fill rectangular selections or flood-fill contiguous enclosed areas in one click."
+      },
+      {
+        "icon": "fa-eye-dropper",
+        "name": "Picker",
+        "description": "Sample any block and variant directly from the canvas into your active slot."
+      },
+      {
+        "icon": "fa-eraser",
+        "name": "Eraser",
+        "description": "Remove blocks cleanly across your active layer with matching brush controls."
+      },
+      {
+        "icon": "fa-hand",
+        "name": "Navigation",
+        "description": "Zoom smoothly with the scroll wheel and pan across large canvases without edits."
+      }
+    ]
+  },
+  "links": {
+    "bugTrackerUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe_EXAMPLE_BUGTRACKER_FORM/viewform",
+    "assetsPackSubmitUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe_EXAMPLE_ASSETSPACK_FORM/viewform",
+    "discordUrl": "https://discord.gg/qozaworks",
+    "email": "qozaworks@gmail.com",
+    "websiteUrl": "https://qozaworks.pl",
+    "githubUrl": "https://github.com/QozaWorks",
+    "youtubeUrl": "https://www.youtube.com/@QozaWorks"
+  },
+  "contacts": [
+    {
+      "title": "Email Studio",
+      "icon": "fa-solid fa-envelope",
+      "actionLabel": "Send Email",
+      "hrefKey": "email",
+      "description": "qozaworks@gmail.com",
+      "external": false
+    },
+    {
+      "title": "Bug Tracker",
+      "icon": "fa-solid fa-bug",
+      "actionLabel": "Report a Bug",
+      "hrefKey": "bugTrackerUrl",
+      "description": "Found a bug or crash? Submit a detailed report via Google Forms.",
+      "external": true
+    },
+    {
+      "title": "QozaWorks Site",
+      "icon": "fa-solid fa-globe",
+      "actionLabel": "Visit QozaWorks",
+      "hrefKey": "websiteUrl",
+      "description": "Explore more projects, updates, and repositories from QozaWorks.",
+      "external": true
+    }
+  ],
+  "requirements": {
+    "minimum": [
+      {
+        "label": "Operating System",
+        "value": "Windows 10 (64-bit) or newer"
+      },
+      {
+        "label": "Memory (RAM)",
+        "value": "500 MB or more"
+      },
+      {
+        "label": "Storage",
+        "value": "500 MB available space"
+      },
+      {
+        "label": "Display",
+        "value": "700 × 600 resolution"
+      },
+      {
+        "label": "Graphics",
+        "value": "Vulkan"
+      }
+    ],
+    "recommended": [
+      {
+        "label": "Operating System",
+        "value": "Windows 10 (64-bit) or newer"
+      },
+      {
+        "label": "Memory (RAM)",
+        "value": "1 GB"
+      },
+      {
+        "label": "Storage",
+        "value": "1 GB"
+      },
+      {
+        "label": "Display",
+        "value": "1920 × 1080 resolution"
+      },
+      {
+        "label": "Graphics",
+        "value": "Vulkan"
+      }
+    ]
+  },
+  "media": [
+    {
+      "id": "start-menu-ui-preview",
+      "type": "image",
+      "title": "Start Menu UI Preview",
+      "category": "",
+      "src": "assets/uploads/ui3new.png",
+      "thumbnail": "assets/uploads/ui3new.png",
+      "description": "Here's what the new canvas creation menu looks like."
+    },
+    {
+      "id": "ui-preview",
+      "type": "image",
+      "title": "UI Preview",
+      "category": "",
+      "src": "assets/uploads/ui1new.png",
+      "thumbnail": "assets/uploads/ui1new.png",
+      "description": "Here's what the program's interface looks like."
+    },
+    {
+      "id": "inventory-ui-preview",
+      "type": "image",
+      "title": "Inventory UI Preview",
+      "category": "",
+      "src": "assets/uploads/ui2new.png",
+      "thumbnail": "assets/uploads/ui2new.png",
+      "description": "Here's what the block inventory looks like."
+    }
+  ],
+  "studio": {
+    "name": "QozaWorks",
+    "tagline": "One-Person Studio",
+    "description": "QozaWorks is an independent studio founded by me - Kazanek. Although I work on most projects on my own, I decided to give my work the identity of a studio. It's a way to bring all my projects and ideas together under one name and give them their own brand.",
+    "founded": "2025",
+    "location": "Poland",
+    "members": [
+      {
+        "name": "MrKazanek",
+        "role": "Founder & Lead Developer",
+        "badgeType": "primary",
+        "avatar": "kazanek.png",
+        "bio": "Founder and owner of QozaWorks, creator of MinePaint. Passionate about programming and a big fan of goats and other animals."
+      }
+    ]
+  }
+}

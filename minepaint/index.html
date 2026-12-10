@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MinePaint - Create. Build. Paint.</title>
+  <meta name="description" content="MinePaint is a free 2D block-painting tool by QozaWorks for creating Minecraft-style panoramas, floor plans, schematics, and pixel art.">
+  <link rel="icon" type="image/png" href="app_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="google-site-verification" content="Sg_ayDz8K2uK6r4KxLsO_2mUFIJtg_uOjWzivv_IG7E">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg" id="hero-bg" style="background-image: url('PanoramaLasUpdate.png');"></div>
+      <div class="hero-pattern"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge-wrap">
+          <a href="download.html" class="hero-badge" id="hero-badge">
+            <span class="pulse-dot"></span>
+            <span id="hero-badge-text">Loading latest version...</span>
+          </a>
+        </div>
+        <h1 class="hero-title" id="hero-title">Create. Build. <span class="text-gradient">Paint.</span></h1>
+        <p class="hero-subtitle" id="hero-subtitle">The ultimate tool for drawing 2D images, panoramas, and schematics using blocks. Bridge the gap between imagination and blocky reality.</p>
+        <div class="hero-buttons">
+          <a href="#description" class="btn btn-outline-light btn-lg">
+            <i class="fa-solid fa-compass"></i> Learn More
+          </a>
+          <a href="download.html" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-download"></i> Download Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="description" class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="section-eyebrow"><i class="fa-solid fa-cube"></i> Overview</span>
+          <h2 class="section-title">What is MinePaint?</h2>
+          <p>MinePaint is a dedicated desktop application designed for crafting 2D block art, panoramic scenes, architectural floor plans, and build blueprints using Minecraft-inspired blocks.</p>
+          <p>Powered by a lightweight Godot engine core, multi-layer canvas management, procedural block coloring, and extensible AssetsPacks, MinePaint gives digital builders a fast and focused creative canvas.</p>
+          <div class="about-highlights">
+            <div class="about-highlight-item"><i class="fa-solid fa-layer-group"></i> Multi-Layer Canvas</div>
+            <div class="about-highlight-item"><i class="fa-solid fa-cubes"></i> Custom AssetsPacks</div>
+            <div class="about-highlight-item"><i class="fa-solid fa-palette"></i> Procedural Coloring</div>
+            <div class="about-highlight-item"><i class="fa-solid fa-image"></i> Instant PNG Export</div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="floating-block block-1"><i class="fa-solid fa-cube"></i></div>
+          <div class="floating-block block-2"><i class="fa-solid fa-pen-nib"></i></div>
+          <div class="floating-block block-3"><i class="fa-solid fa-layer-group"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section bg-subtle">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> Capabilities</span>
+          <h2 class="section-title">Tools & Features</h2>
+          <p class="section-desc">Everything you need to sketch, layer, color, and export your block creations.</p>
+        </div>
+
+        <div class="tools-grid">
+          <div class="card card-lift tool-card">
+            <div class="icon-box"><i class="fa-solid fa-pen"></i></div>
+            <h3>Pen</h3>
+            <p>Draw blocks precisely with adjustable square or round brush sizes from 1 to 64.</p>
+          </div>
+          <div class="card card-lift tool-card">
+            <div class="icon-box"><i class="fa-solid fa-fill-drip"></i></div>
+            <h3>Fill & Bucket</h3>
+            <p>Fill rectangular selections or flood-fill contiguous enclosed areas in one click.</p>
+          </div>
+          <div class="card card-lift tool-card">
+            <div class="icon-box"><i class="fa-solid fa-eye-dropper"></i></div>
+            <h3>Picker</h3>
+            <p>Sample any block and variant directly from the canvas into your active slot.</p>
+          </div>
+          <div class="card card-lift tool-card">
+            <div class="icon-box"><i class="fa-solid fa-eraser"></i></div>
+            <h3>Eraser</h3>
+            <p>Remove blocks cleanly across your active layer with matching brush controls.</p>
+          </div>
+          <div class="card card-lift tool-card">
+            <div class="icon-box"><i class="fa-solid fa-hand"></i></div>
+            <h3>Navigation</h3>
+            <p>Zoom smoothly with the scroll wheel and pan across large canvases without edits.</p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-item bento-large">
+            <div>
+              <h3>Layer & Scene System</h3>
+              <p>Build rich compositions with unlimited re-orderable layers, per-layer visibility toggles, Sun & Moon celestial objects, dynamic day/night sky gradients, and Rain/Snow weather overlays.</p>
+            </div>
+            <i class="fa-solid fa-layer-group bento-bg-icon"></i>
+          </div>
+          <div class="bento-item">
+            <div>
+              <h3>Smart Hotbar & Variants</h3>
+              <p>Keep your 9 most recent blocks ready on keys 1–9 and switch blockstates or procedural HEX tints effortlessly.</p>
+            </div>
+            <i class="fa-solid fa-box-open bento-icon"></i>
+          </div>
+          <div class="bento-item">
+            <div>
+              <h3>Custom Canvas up to 350×350</h3>
+              <p>Resize freely with optional grid lines and spaced or precise axis rulers.</p>
+            </div>
+            <i class="fa-solid fa-expand bento-icon"></i>
+          </div>
+          <div class="bento-item bento-wide">
+            <div>
+              <h3>Save, Export & Extend with AssetsPacks</h3>
+              <ul class="minimal-list">
+                <li><i class="fa-solid fa-check"></i> Native <code>.mcpaint</code> project format with Save & Save As workflows</li>
+                <li><i class="fa-solid fa-check"></i> Crisp <code>.png</code> image exports plus instant F2 window captures</li>
+                <li><i class="fa-solid fa-check"></i> Folder & <code>.zip</code> AssetsPacks support for custom blocks, themes, and categories</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-photo-film"></i> Showcase</span>
+          <h2 class="section-title">Photos & Videos</h2>
+          <p class="section-desc">Explore screenshots of DiaxUI, canvas tools, and community creations inside MinePaint.</p>
+        </div>
+
+        <div class="filter-bar" style="justify-content:center;">
+          <div class="filter-pills" id="media-filters">
+            <button type="button" class="filter-pill active" data-filter="all">All Media</button>
+            <button type="button" class="filter-pill" data-filter="image">Photos</button>
+            <button type="button" class="filter-pill" data-filter="video">Videos</button>
+          </div>
+        </div>
+
+        <div class="media-grid" id="media-grid"></div>
+      </div>
+    </section>
+
+    <section id="requirements" class="section dark-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-microchip"></i> Specifications</span>
+          <h2 class="section-title text-white">System Requirements</h2>
+          <p class="section-desc">Lightweight and optimized to run smoothly on Windows desktops and laptops.</p>
+        </div>
+
+        <div class="requirements-grid" id="home-requirements-grid"></div>
+
+        <div class="text-center" style="margin-top:34px;">
+          <a href="download.html" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-download"></i> Go to Download Center
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="section bg-subtle">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-users"></i> Creators</span>
+          <h2 class="section-title">The Studio</h2>
+          <p class="section-desc">Meet the team behind MinePaint.</p>
+        </div>
+
+        <div id="studio-container"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow"><i class="fa-solid fa-envelope"></i> Connect</span>
+          <h2 class="section-title">Contact QozaWorks</h2>
+          <p class="section-desc">Report issues, share AssetsPacks, or reach out directly.</p>
+        </div>
+
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/site-shell.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
