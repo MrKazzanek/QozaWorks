@@ -150,6 +150,11 @@
             "title": "Pack File (pack.json)",
             "id": "pack",
             "file": "content/docs/Alp-Y26R02/pack.md"
+          },
+          {
+            "title": "Create Own Block",
+            "id": "create-own-block",
+            "file": "content/docs/Alp-Y26R02/create-own-block.md"
           }
         ]
       }
