@@ -81,6 +81,11 @@
         "icon": "fa-hand",
         "name": "Navigation",
         "description": "Zoom smoothly with the scroll wheel and pan across large canvases without edits."
+      },
+      {
+        "icon": "fa-plus",
+        "name": "And More!",
+        "description": ""
       }
     ]
   },
