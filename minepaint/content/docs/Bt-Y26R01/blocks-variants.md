@@ -1,5 +1,4 @@
-
-# Block Variants
+# Blocks Variants
 
 Variants allow you to create different versions of the same block. Each variant can have its own identifier, name, and texture, allowing a single block to have multiple visual variations.
 
