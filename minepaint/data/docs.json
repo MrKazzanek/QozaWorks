@@ -157,6 +157,11 @@
             "file": "content/docs/Alp-Y26R02/create-own-block.md"
           },
           {
+            "title": "Blocks Variants",
+            "id": "blocks-variants",
+            "file": "content/docs/Bt-Y26R01/blocks-variants.md"
+          },
+          {
             "title": "Create Own Block Category",
             "id": "create-own-block-category",
             "file": "content/docs/Bt-Y26R01/create-own-block-category.md"
