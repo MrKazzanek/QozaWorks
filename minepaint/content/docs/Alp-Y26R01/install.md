@@ -5,7 +5,7 @@ To download MinePaint, visit the [Download page](download.html), choose your ver
 ## Requirements
 
 - **Operating System:** Windows 10 or later
-- **Memory (RAM):** At least 512 MB
+- **Memory (RAM):** At least 500 MB
 
 ---
 

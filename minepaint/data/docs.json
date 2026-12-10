@@ -1,47 +1,156 @@
 {
   "defaultVersion": "Alp-Y26R02",
-  "versions": ["Alp-Y26R02", "Alp-Y26R01", "Alp-Y25R02", "Alp-Y25R01"],
+  "versions": [
+    "Alp-Y26R02",
+    "Alp-Y26R01",
+    "Alp-Y25R02",
+    "Alp-Y25R01"
+  ],
   "content": {
     "Alp-Y26R02": [
       {
         "category": "Getting Started",
         "pages": [
-          { "title": "Introduction", "id": "intro", "file": "content/docs/Alp-Y25R01/intro.md" },
-          { "title": "Authors", "id": "authors", "file": "content/docs/Alp-Y25R01/authors.md" },
-          { "title": "Installation", "id": "install", "file": "content/docs/Alp-Y26R01/install.md" }
+          {
+            "title": "Introduction",
+            "id": "intro",
+            "file": "content/docs/Alp-Y25R01/intro.md"
+          },
+          {
+            "title": "Authors",
+            "id": "authors",
+            "file": "content/docs/Alp-Y25R01/authors.md"
+          },
+          {
+            "title": "Installation",
+            "id": "install",
+            "file": "content/docs/Alp-Y26R01/install.md"
+          }
         ]
       },
       {
         "category": "Navigating the Program",
         "pages": [
-          { "title": "Tool Selection", "id": "tool-select", "file": "content/docs/Alp-Y25R02/tool.md" },
-          { "title": "Drawing", "id": "drawing", "file": "content/docs/Alp-Y25R02/drawing.md" },
-          { "title": "Brush Size", "id": "brush-size", "file": "content/docs/Alp-Y26R01/tool_size.md" },
-          { "title": "Brush Shape", "id": "brush-shape", "file": "content/docs/Alp-Y26R02/brush_shape.md" },
-          { "title": "Filling", "id": "filling", "file": "content/docs/Alp-Y25R02/filling.md" },
-          { "title": "Erasing", "id": "erasing", "file": "content/docs/Alp-Y25R02/erasing.md" },
-          { "title": "Quick Block Selection", "id": "fast-pick-block", "file": "content/docs/Alp-Y25R02/fast_pick_block.md" },
-          { "title": "Inventory", "id": "inventory", "file": "content/docs/Alp-Y25R02/draw_block_selection.md" },
-          { "title": "Blockstates Inventory", "id": "blockstates", "file": "content/docs/Alp-Y26R02/blockstates.md" },
-          { "title": "Hotbar", "id": "hotbar", "file": "content/docs/Alp-Y25R02/hotbar.md" },
-          { "title": "Saving & Loading", "id": "save-and-load", "file": "content/docs/Alp-Y26R02/save_and_load.md" },
-          { "title": "Clearing the Canvas", "id": "clear", "file": "content/docs/Alp-Y26R02/clear.md" },
-          { "title": "Resizing Canvas", "id": "resize", "file": "content/docs/Alp-Y26R02/resize.md" },
-          { "title": "Layers System", "id": "layers", "file": "content/docs/Alp-Y25R02/layers.md" },
-          { "title": "Weather System", "id": "weather", "file": "content/docs/Alp-Y26R01/weather.md" },
-          { "title": "Time System", "id": "time", "file": "content/docs/Alp-Y26R02/time.md" },
-          { "title": "Objects System", "id": "objects", "file": "content/docs/Alp-Y26R02/objects.md" },
-          { "title": "Keyboard Shortcuts", "id": "shortcuts", "file": "content/docs/Alp-Y26R02/shortcuts.md" },
-          { "title": "Efficiency Features", "id": "efficiency", "file": "content/docs/Alp-Y26R02/efficiency.md" },
-          { "title": "AssetsPacks", "id": "assetspacks", "file": "content/docs/Alp-Y26R02/assetspacks.md" }
+          {
+            "title": "Tool Selection",
+            "id": "tool-select",
+            "file": "content/docs/Alp-Y25R02/tool.md"
+          },
+          {
+            "title": "Drawing",
+            "id": "drawing",
+            "file": "content/docs/Alp-Y25R02/drawing.md"
+          },
+          {
+            "title": "Brush Size",
+            "id": "brush-size",
+            "file": "content/docs/Alp-Y26R01/tool_size.md"
+          },
+          {
+            "title": "Brush Shape",
+            "id": "brush-shape",
+            "file": "content/docs/Alp-Y26R02/brush_shape.md"
+          },
+          {
+            "title": "Filling",
+            "id": "filling",
+            "file": "content/docs/Alp-Y25R02/filling.md"
+          },
+          {
+            "title": "Erasing",
+            "id": "erasing",
+            "file": "content/docs/Alp-Y25R02/erasing.md"
+          },
+          {
+            "title": "Quick Block Selection",
+            "id": "fast-pick-block",
+            "file": "content/docs/Alp-Y25R02/fast_pick_block.md"
+          },
+          {
+            "title": "Inventory",
+            "id": "inventory",
+            "file": "content/docs/Alp-Y25R02/draw_block_selection.md"
+          },
+          {
+            "title": "Blockstates Inventory",
+            "id": "blockstates",
+            "file": "content/docs/Alp-Y26R02/blockstates.md"
+          },
+          {
+            "title": "Hotbar",
+            "id": "hotbar",
+            "file": "content/docs/Alp-Y25R02/hotbar.md"
+          },
+          {
+            "title": "Saving & Loading",
+            "id": "save-and-load",
+            "file": "content/docs/Alp-Y26R02/save_and_load.md"
+          },
+          {
+            "title": "Clearing the Canvas",
+            "id": "clear",
+            "file": "content/docs/Alp-Y26R02/clear.md"
+          },
+          {
+            "title": "Resizing Canvas",
+            "id": "resize",
+            "file": "content/docs/Alp-Y26R02/resize.md"
+          },
+          {
+            "title": "Layers System",
+            "id": "layers",
+            "file": "content/docs/Alp-Y25R02/layers.md"
+          },
+          {
+            "title": "Weather System",
+            "id": "weather",
+            "file": "content/docs/Alp-Y26R01/weather.md"
+          },
+          {
+            "title": "Time System",
+            "id": "time",
+            "file": "content/docs/Alp-Y26R02/time.md"
+          },
+          {
+            "title": "Objects System",
+            "id": "objects",
+            "file": "content/docs/Alp-Y26R02/objects.md"
+          },
+          {
+            "title": "Keyboard Shortcuts",
+            "id": "shortcuts",
+            "file": "content/docs/Alp-Y26R02/shortcuts.md"
+          },
+          {
+            "title": "Efficiency Features",
+            "id": "efficiency",
+            "file": "content/docs/Alp-Y26R02/efficiency.md"
+          },
+          {
+            "title": "AssetsPacks",
+            "id": "assetspacks",
+            "file": "content/docs/Alp-Y26R02/assetspacks.md"
+          }
         ]
       },
       {
         "category": "Developers",
         "pages": [
-          { "title": "Overview", "id": "overview", "file": "content/docs/Alp-Y26R02/overview.md" },
-          { "title": "Pack Structure", "id": "structure", "file": "content/docs/Alp-Y26R02/structure.md" },
-          { "title": "Pack File (pack.json)", "id": "pack", "file": "content/docs/Alp-Y26R02/pack.md" }
+          {
+            "title": "Overview",
+            "id": "overview",
+            "file": "content/docs/Alp-Y26R02/overview.md"
+          },
+          {
+            "title": "Pack Structure",
+            "id": "structure",
+            "file": "content/docs/Alp-Y26R02/structure.md"
+          },
+          {
+            "title": "Pack File (pack.json)",
+            "id": "pack",
+            "file": "content/docs/Alp-Y26R02/pack.md"
+          }
         ]
       }
     ],
@@ -49,30 +158,106 @@
       {
         "category": "Getting Started",
         "pages": [
-          { "title": "Introduction", "id": "intro", "file": "content/docs/Alp-Y25R01/intro.md" },
-          { "title": "Authors", "id": "authors", "file": "content/docs/Alp-Y25R01/authors.md" },
-          { "title": "Installation", "id": "install", "file": "content/docs/Alp-Y26R01/install.md" }
+          {
+            "title": "Introduction",
+            "id": "intro",
+            "file": "content/docs/Alp-Y25R01/intro.md"
+          },
+          {
+            "title": "Authors",
+            "id": "authors",
+            "file": "content/docs/Alp-Y25R01/authors.md"
+          },
+          {
+            "title": "Installation",
+            "id": "install",
+            "file": "content/docs/Alp-Y26R01/install.md"
+          }
         ]
       },
       {
         "category": "Navigating the Program",
         "pages": [
-          { "title": "Tool Selection", "id": "tool-select", "file": "content/docs/Alp-Y25R02/tool.md" },
-          { "title": "Drawing", "id": "drawing", "file": "content/docs/Alp-Y25R02/drawing.md" },
-          { "title": "Brush Size", "id": "brush-size", "file": "content/docs/Alp-Y26R01/tool_size.md" },
-          { "title": "Filling", "id": "filling", "file": "content/docs/Alp-Y25R02/filling.md" },
-          { "title": "Erasing", "id": "erasing", "file": "content/docs/Alp-Y25R02/erasing.md" },
-          { "title": "Quick Block Selection", "id": "fast-pick-block", "file": "content/docs/Alp-Y25R02/fast_pick_block.md" },
-          { "title": "Inventory", "id": "inventory", "file": "content/docs/Alp-Y25R02/draw_block_selection.md" },
-          { "title": "Blockstates Inventory", "id": "blockstates", "file": "content/docs/Alp-Y25R02/blockstates.md" },
-          { "title": "Hotbar", "id": "hotbar", "file": "content/docs/Alp-Y25R02/hotbar.md" },
-          { "title": "Saving & Loading", "id": "save-and-load", "file": "content/docs/Alp-Y25R01/save_and_load.md" },
-          { "title": "Resizing Canvas", "id": "resize", "file": "content/docs/Alp-Y25R02/resize.md" },
-          { "title": "Layers System", "id": "layers", "file": "content/docs/Alp-Y25R02/layers.md" },
-          { "title": "Weather System", "id": "weather", "file": "content/docs/Alp-Y26R01/weather.md" },
-          { "title": "Time System", "id": "time", "file": "content/docs/Alp-Y26R01/time.md" },
-          { "title": "Objects System", "id": "objects", "file": "content/docs/Alp-Y26R01/objects.md" },
-          { "title": "Keyboard Shortcuts", "id": "shortcuts", "file": "content/docs/Alp-Y26R01/shortcuts.md" }
+          {
+            "title": "Tool Selection",
+            "id": "tool-select",
+            "file": "content/docs/Alp-Y25R02/tool.md"
+          },
+          {
+            "title": "Drawing",
+            "id": "drawing",
+            "file": "content/docs/Alp-Y25R02/drawing.md"
+          },
+          {
+            "title": "Brush Size",
+            "id": "brush-size",
+            "file": "content/docs/Alp-Y26R01/tool_size.md"
+          },
+          {
+            "title": "Filling",
+            "id": "filling",
+            "file": "content/docs/Alp-Y25R02/filling.md"
+          },
+          {
+            "title": "Erasing",
+            "id": "erasing",
+            "file": "content/docs/Alp-Y25R02/erasing.md"
+          },
+          {
+            "title": "Quick Block Selection",
+            "id": "fast-pick-block",
+            "file": "content/docs/Alp-Y25R02/fast_pick_block.md"
+          },
+          {
+            "title": "Inventory",
+            "id": "inventory",
+            "file": "content/docs/Alp-Y25R02/draw_block_selection.md"
+          },
+          {
+            "title": "Blockstates Inventory",
+            "id": "blockstates",
+            "file": "content/docs/Alp-Y25R02/blockstates.md"
+          },
+          {
+            "title": "Hotbar",
+            "id": "hotbar",
+            "file": "content/docs/Alp-Y25R02/hotbar.md"
+          },
+          {
+            "title": "Saving & Loading",
+            "id": "save-and-load",
+            "file": "content/docs/Alp-Y25R01/save_and_load.md"
+          },
+          {
+            "title": "Resizing Canvas",
+            "id": "resize",
+            "file": "content/docs/Alp-Y25R02/resize.md"
+          },
+          {
+            "title": "Layers System",
+            "id": "layers",
+            "file": "content/docs/Alp-Y25R02/layers.md"
+          },
+          {
+            "title": "Weather System",
+            "id": "weather",
+            "file": "content/docs/Alp-Y26R01/weather.md"
+          },
+          {
+            "title": "Time System",
+            "id": "time",
+            "file": "content/docs/Alp-Y26R01/time.md"
+          },
+          {
+            "title": "Objects System",
+            "id": "objects",
+            "file": "content/docs/Alp-Y26R01/objects.md"
+          },
+          {
+            "title": "Keyboard Shortcuts",
+            "id": "shortcuts",
+            "file": "content/docs/Alp-Y26R01/shortcuts.md"
+          }
         ]
       }
     ],
@@ -80,26 +265,86 @@
       {
         "category": "Getting Started",
         "pages": [
-          { "title": "Introduction", "id": "intro", "file": "content/docs/Alp-Y25R01/intro.md" },
-          { "title": "Authors", "id": "authors", "file": "content/docs/Alp-Y25R01/authors.md" },
-          { "title": "Installation", "id": "install", "file": "content/docs/Alp-Y25R02/install.md" }
+          {
+            "title": "Introduction",
+            "id": "intro",
+            "file": "content/docs/Alp-Y25R01/intro.md"
+          },
+          {
+            "title": "Authors",
+            "id": "authors",
+            "file": "content/docs/Alp-Y25R01/authors.md"
+          },
+          {
+            "title": "Installation",
+            "id": "install",
+            "file": "content/docs/Alp-Y25R02/install.md"
+          }
         ]
       },
       {
         "category": "Navigating the Program",
         "pages": [
-          { "title": "Tool Selection", "id": "tool-select", "file": "content/docs/Alp-Y25R02/tool.md" },
-          { "title": "Drawing", "id": "drawing", "file": "content/docs/Alp-Y25R02/drawing.md" },
-          { "title": "Filling", "id": "filling", "file": "content/docs/Alp-Y25R02/filling.md" },
-          { "title": "Erasing", "id": "erasing", "file": "content/docs/Alp-Y25R02/erasing.md" },
-          { "title": "Quick Block Selection", "id": "fast-pick-block", "file": "content/docs/Alp-Y25R02/fast_pick_block.md" },
-          { "title": "Inventory", "id": "inventory", "file": "content/docs/Alp-Y25R02/draw_block_selection.md" },
-          { "title": "Blockstates Inventory", "id": "blockstates", "file": "content/docs/Alp-Y25R02/blockstates.md" },
-          { "title": "Hotbar", "id": "hotbar", "file": "content/docs/Alp-Y25R02/hotbar.md" },
-          { "title": "Saving & Loading", "id": "save-and-load", "file": "content/docs/Alp-Y25R01/save_and_load.md" },
-          { "title": "Resizing Canvas", "id": "resize", "file": "content/docs/Alp-Y25R02/resize.md" },
-          { "title": "Layers System", "id": "layers", "file": "content/docs/Alp-Y25R02/layers.md" },
-          { "title": "Keyboard Shortcuts", "id": "shortcuts", "file": "content/docs/Alp-Y25R02/shortcuts.md" }
+          {
+            "title": "Tool Selection",
+            "id": "tool-select",
+            "file": "content/docs/Alp-Y25R02/tool.md"
+          },
+          {
+            "title": "Drawing",
+            "id": "drawing",
+            "file": "content/docs/Alp-Y25R02/drawing.md"
+          },
+          {
+            "title": "Filling",
+            "id": "filling",
+            "file": "content/docs/Alp-Y25R02/filling.md"
+          },
+          {
+            "title": "Erasing",
+            "id": "erasing",
+            "file": "content/docs/Alp-Y25R02/erasing.md"
+          },
+          {
+            "title": "Quick Block Selection",
+            "id": "fast-pick-block",
+            "file": "content/docs/Alp-Y25R02/fast_pick_block.md"
+          },
+          {
+            "title": "Inventory",
+            "id": "inventory",
+            "file": "content/docs/Alp-Y25R02/draw_block_selection.md"
+          },
+          {
+            "title": "Blockstates Inventory",
+            "id": "blockstates",
+            "file": "content/docs/Alp-Y25R02/blockstates.md"
+          },
+          {
+            "title": "Hotbar",
+            "id": "hotbar",
+            "file": "content/docs/Alp-Y25R02/hotbar.md"
+          },
+          {
+            "title": "Saving & Loading",
+            "id": "save-and-load",
+            "file": "content/docs/Alp-Y25R01/save_and_load.md"
+          },
+          {
+            "title": "Resizing Canvas",
+            "id": "resize",
+            "file": "content/docs/Alp-Y25R02/resize.md"
+          },
+          {
+            "title": "Layers System",
+            "id": "layers",
+            "file": "content/docs/Alp-Y25R02/layers.md"
+          },
+          {
+            "title": "Keyboard Shortcuts",
+            "id": "shortcuts",
+            "file": "content/docs/Alp-Y25R02/shortcuts.md"
+          }
         ]
       }
     ],
@@ -107,19 +352,51 @@
       {
         "category": "Getting Started",
         "pages": [
-          { "title": "Introduction", "id": "intro", "file": "content/docs/Alp-Y25R01/intro.md" },
-          { "title": "Authors", "id": "authors", "file": "content/docs/Alp-Y25R01/authors.md" },
-          { "title": "Installation", "id": "install", "file": "content/docs/Alp-Y25R01/install.md" }
+          {
+            "title": "Introduction",
+            "id": "intro",
+            "file": "content/docs/Alp-Y25R01/intro.md"
+          },
+          {
+            "title": "Authors",
+            "id": "authors",
+            "file": "content/docs/Alp-Y25R01/authors.md"
+          },
+          {
+            "title": "Installation",
+            "id": "install",
+            "file": "content/docs/Alp-Y25R01/install.md"
+          }
         ]
       },
       {
         "category": "Navigating the Program",
         "pages": [
-          { "title": "Drawing", "id": "drawing", "file": "content/docs/Alp-Y25R01/drawing.md" },
-          { "title": "Erasing", "id": "erasing", "file": "content/docs/Alp-Y25R01/erasing.md" },
-          { "title": "Quick Block Selection", "id": "fast-pick-block", "file": "content/docs/Alp-Y25R01/fast_pick_block.md" },
-          { "title": "Draw Block Selection", "id": "draw-block-selection", "file": "content/docs/Alp-Y25R01/draw_block_selection.md" },
-          { "title": "Saving & Loading", "id": "save-and-load", "file": "content/docs/Alp-Y25R01/save_and_load.md" }
+          {
+            "title": "Drawing",
+            "id": "drawing",
+            "file": "content/docs/Alp-Y25R01/drawing.md"
+          },
+          {
+            "title": "Erasing",
+            "id": "erasing",
+            "file": "content/docs/Alp-Y25R01/erasing.md"
+          },
+          {
+            "title": "Quick Block Selection",
+            "id": "fast-pick-block",
+            "file": "content/docs/Alp-Y25R01/fast_pick_block.md"
+          },
+          {
+            "title": "Draw Block Selection",
+            "id": "draw-block-selection",
+            "file": "content/docs/Alp-Y25R01/draw_block_selection.md"
+          },
+          {
+            "title": "Saving & Loading",
+            "id": "save-and-load",
+            "file": "content/docs/Alp-Y25R01/save_and_load.md"
+          }
         ]
       }
     ]
