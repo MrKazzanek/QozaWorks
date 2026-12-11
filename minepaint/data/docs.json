@@ -32,14 +32,14 @@
         "category": "Navigating the Program",
         "pages": [
           {
-            "title": "Main Menu",
-            "id": "main-menu",
-            "file": "content/docs/Bt-Y26R01/main-menu.md"
-          },
-          {
             "title": "Splash Screen",
             "id": "splash-screen",
             "file": "content/docs/Bt-Y26R01/splash-screen.md"
+          },
+          {
+            "title": "Main Menu",
+            "id": "main-menu",
+            "file": "content/docs/Bt-Y26R01/main-menu.md"
           },
           {
             "title": "Tool Selection",
