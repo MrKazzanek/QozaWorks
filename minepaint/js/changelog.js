@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function showHub() {
     hubView.style.display = 'block';
     articleView.style.display = 'none';
-    document.title = 'MinePaint Changelog — Update Articles';
+    document.title = 'MinePaint - Changelogs';
     renderHub();
   }
 
@@ -131,7 +131,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     articleView.style.display = 'block';
 
     const title = art.title || `Version ${art.version}`;
-    document.title = `${title} — MinePaint Changelog`;
+    document.title = `MinePaint - ${title} changelog`;
 
     const bc = document.getElementById('article-breadcrumbs');
     bc.innerHTML = `<i class="fa-solid fa-newspaper"></i> <a href="changelog.html">Changelog</a> / <span class="bc-active">${escapeHtml(art.version)}</span>`;

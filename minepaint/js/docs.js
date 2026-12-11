@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       history.pushState(null, '', `docs.html?v=${encodeURIComponent(currentVersion)}&page=${encodeURIComponent(page.id)}`);
     }
 
-    document.title = `${page.title} — MinePaint Docs`;
+    document.title = `MinePaint - Docs:${page.title}`;
     breadcrumbs.innerHTML = `<i class="fa-solid fa-book"></i> Docs / ${escapeHtml(currentVersion)} / ${escapeHtml(page.category)} / <span class="bc-active">${escapeHtml(page.title)}</span>`;
 
     document.querySelectorAll('.docs-nav-link').forEach(el => el.classList.remove('active'));
