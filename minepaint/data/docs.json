@@ -77,6 +77,11 @@
             "file": "content/docs/Alp-Y26R02/blockstates.md"
           },
           {
+            "title": "Custom Colors for Blocks or Their Elements",
+            "id": "custom-colors-for-blocks-or-their-elements",
+            "file": "content/docs/Bt-Y26R01/custom-colors-for-blocks-or-their-elements.md"
+          },
+          {
             "title": "Hotbar",
             "id": "hotbar",
             "file": "content/docs/Alp-Y25R02/hotbar.md"
