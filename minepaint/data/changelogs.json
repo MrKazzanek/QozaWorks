@@ -185,7 +185,7 @@
       "displayDate": "March 19, 2025",
       "author": "MrKazanek",
       "coverImage": null,
-      "summary": "Added Moss blocks, Pale Oak variants, Quick Block Selection (1–9), Loading Screen, and Clear Canvas confirmation.",
+      "summary": "Added Moss blocks, Pale Oak variants, Quick Block Selection (1-9), Loading Screen, and Clear Canvas confirmation.",
       "tags": [
         "Legacy",
         "Blocks",
@@ -236,7 +236,7 @@
       "type": "Patch",
       "badgeStyle": "patch",
       "date": "2025-03-16",
-      "displayDate": "March 15–16, 2025",
+      "displayDate": "March 15-16, 2025",
       "author": "MrKazanek",
       "coverImage": null,
       "summary": "Resolved brush size resetting, daytime air block glitch at night, and inventory toggle key issues.",

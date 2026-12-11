@@ -4,9 +4,9 @@ The `Fill` tool, available in the toolbar, is used for filling areas in the prog
 
 ## How to use the tool?
 
-[[Left Mouse Button]] – fills the selected area with the currently selected block.
+[[Left Mouse Button]] - fills the selected area with the currently selected block.
 
-[[Right Mouse Button]] – removes the contents of the selected area (clears it).
+[[Right Mouse Button]] - removes the contents of the selected area (clears it).
 
 ## Filling Process
 

@@ -8,9 +8,9 @@ The time system is responsible for setting the canvas background color. The back
 
 The program includes a `Time` panel, where you can choose one of three options:
 
-- **Day** – sets the daytime Minecraft sky colors. Colors used: Top → `#7cabff`, Bottom → `#8cb5ff`
-- **Night** – sets the nighttime Minecraft sky colors. Colors used: Top → `#0a0d17`, Bottom → `#0b0b14`
-- **Own** – allows you to set your own background colors.
+- **Day** - sets the daytime Minecraft sky colors. Colors used: Top → `#7cabff`, Bottom → `#8cb5ff`
+- **Night** - sets the nighttime Minecraft sky colors. Colors used: Top → `#0a0d17`, Bottom → `#0b0b14`
+- **Own** - allows you to set your own background colors.
 
 ---
 

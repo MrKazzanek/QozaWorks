@@ -29,4 +29,4 @@ ExampleAssetsPack/
 The `pack.json` file is required for the AssetsPack to be visible in the program.
 
 > [!INFO] Worth Knowing
-> If an AssetsPack is missing a folder or file, it’s not a problem – the program will use its default assets instead.
+> If an AssetsPack is missing a folder or file, it’s not a problem - the program will use its default assets instead.

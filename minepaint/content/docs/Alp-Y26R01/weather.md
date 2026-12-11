@@ -6,9 +6,9 @@ The weather system applies a visual effect to the canvas in the form of rain or 
 
 To enable rain or snow on the canvas, go to the `Weather` panel and select one of the three available options:
 
-- **Clear** – disables the weather effect
-- **Rain** – enables the rain effect
-- **Snow** – enables the snow effect
+- **Clear** - disables the weather effect
+- **Rain** - enables the rain effect
+- **Snow** - enables the snow effect
 
 > [!WARNING] Warning
 > Only one weather effect can be enabled on a single canvas at a time.

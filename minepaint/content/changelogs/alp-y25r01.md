@@ -8,10 +8,10 @@ Migrating to the **Godot Engine** required rewriting the application from the gr
 
 ## New Versioning System
 
-Introduced year-revision versioning: `Alp-Y25R01` (`Alpha` – `Year 25` – `Revision 01`).
+Introduced year-revision versioning: `Alp-Y25R01` (`Alpha` - `Year 25` - `Revision 01`).
 
 ## Foundational Features
 
 - Draw with [[LMB]] and erase with [[RMB]].
-- Select blocks via keys [[1]]–[[9]] and pick blocks with [[Middle Mouse Button]].
+- Select blocks via keys [[1]]-[[9]] and pick blocks with [[Middle Mouse Button]].
 - Save and load `.mcpaint` project files.

@@ -41,12 +41,12 @@ Each variant can have its own texture configuration using the `texture` key.
 
 The variant texture system works in the same way as for standard blocks. You can use multiple layers and all available texture properties:
 
-- `path` – path to the texture file.
-- `flip` – texture flipping (`X`, `Y`, or `XY`).
-- `rotate` – texture rotation (`0`, `90`, `180`, or `270`).
-- `color` – texture tinting using a HEX color.
-- `opacity` – texture opacity (from `0` to `1`).
-- `bright` – texture brightness adjustment (from `-1` to `1`).
+- `path` - path to the texture file.
+- `flip` - texture flipping (`X`, `Y`, or `XY`).
+- `rotate` - texture rotation (`0`, `90`, `180`, or `270`).
+- `color` - texture tinting using a HEX color.
+- `opacity` - texture opacity (from `0` to `1`).
+- `bright` - texture brightness adjustment (from `-1` to `1`).
 
 Texture file paths are resolved from the following folder:
 

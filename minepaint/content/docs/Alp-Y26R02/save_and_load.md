@@ -8,7 +8,7 @@ Allows you to save the canvas as a new `.mcpaint` file. After clicking, a window
 
 ## Button: Save
 
-Allows you to save the canvas in a `.mcpaint` file. If the canvas was previously saved as a `.mcpaint` file, this button overwrites the changes in that file. If the canvas has not been saved before, this button works like `Save as` – it opens a window to choose the save location and file name.
+Allows you to save the canvas in a `.mcpaint` file. If the canvas was previously saved as a `.mcpaint` file, this button overwrites the changes in that file. If the canvas has not been saved before, this button works like `Save as` - it opens a window to choose the save location and file name.
 
 ## Button: Open
 

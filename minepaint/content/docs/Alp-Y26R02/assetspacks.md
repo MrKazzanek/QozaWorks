@@ -26,4 +26,4 @@ C:\Users\User\AppData\Roaming\Godot\app_userdata\MinePaint\assets_packs
 
 ## How to Enable a Selected AssetsPack?
 
-To activate a chosen pack, open the AssetsPack manager with the `AP` button and check the checkbox next to the desired pack. When a pack is enabled, its tile will be highlighted in green and the checkbox marked. Up/Down arrow buttons will also appear, allowing you to set the order of enabled packs. A pack higher in the order has priority – for example, if two packs modify the texture of the dirt block, the texture from the pack higher in the list will be applied.
+To activate a chosen pack, open the AssetsPack manager with the `AP` button and check the checkbox next to the desired pack. When a pack is enabled, its tile will be highlighted in green and the checkbox marked. Up/Down arrow buttons will also appear, allowing you to set the order of enabled packs. A pack higher in the order has priority - for example, if two packs modify the texture of the dirt block, the texture from the pack higher in the list will be applied.

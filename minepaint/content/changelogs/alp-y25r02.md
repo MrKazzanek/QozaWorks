@@ -6,7 +6,7 @@
 
 - **Layer System:** Add (`+`), remove (`-`), reorder with up/down arrows, and toggle layer visibility via checkboxes.
 - **Custom Canvas Size:** Resize canvases anywhere from `1×1` up to `300×300` blocks.
-- **Smart Hotbar:** Stores your 9 most recently used blocks or blockstates, accessible via keys [[1]]–[[9]].
+- **Smart Hotbar:** Stores your 9 most recently used blocks or blockstates, accessible via keys [[1]]-[[9]].
 
 ## Tools & Inventory
 

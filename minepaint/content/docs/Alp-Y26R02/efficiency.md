@@ -18,8 +18,8 @@ The `#` button toggles the canvas grid on or off. The grid helps with drawing an
 
 The `R` button toggles the canvas rulers on or off. This feature has several modes that can be changed by clicking the `R` button:
 
-1. **Off** – rulers are hidden.
-2. **Spaced** – rulers are visible, marked every 5 blocks.
-3. **Precise** – rulers are visible, marked for every single block.
+1. **Off** - rulers are hidden.
+2. **Spaced** - rulers are visible, marked every 5 blocks.
+3. **Precise** - rulers are visible, marked for every single block.
 
 By default, the rulers are off. The visibility state and marking type are saved.
