@@ -107,6 +107,11 @@
             "file": "content/docs/Alp-Y26R02/resize.md"
           },
           {
+            "title": "Canvas Zooming & Navigation",
+            "id": "canvas-zooming-navigation",
+            "file": "content/docs/Bt-Y26R01/canvas-zooming-navigation.md"
+          },
+          {
             "title": "Layers System",
             "id": "layers",
             "file": "content/docs/Alp-Y25R02/layers.md"
