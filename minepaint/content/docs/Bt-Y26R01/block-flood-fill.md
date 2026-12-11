@@ -6,5 +6,5 @@ The tool also allows you to clear areas filled with a specific block.
 
 ### Controls
 
-- **Left Mouse Button** - Fills the selected area with the currently selected block.
-- **Right Mouse Button** - Clears the selected area.
+- [[Left Mouse Button]] - Fills the selected area with the currently selected block.
+- [[Right Mouse Button]] - Clears the selected area.
