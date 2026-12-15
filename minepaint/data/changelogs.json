@@ -10,7 +10,7 @@
       "displayDate": "December 15, 2026",
       "author": "MrKazanek",
       "coverImage": "assets/uploads/iluzja_chefrenA.png",
-      "summary": "Summary of changes in this update.",
+      "summary": "MinePaint now runs in a resizable window and supports multiple languages (English and Polish) and light/dark/custom themes. It adds four new tools (Select & Move, Spray, Shade, Shapes), layer settings with flatten options, undo/redo, zoom and crop shortcuts, and a much more flexible export window (PNG, JPG, WEBP, GIF). Over 80 new blocks and animated and non-pixelated block types are included, along with a smarter inventory search, a redesigned start menu with recent files, and performance improvements. AssetsPacks can now add custom themes, languages, splash texts and inventory sorting rules, and a new version numbering system has been introduced.",
       "tags": [
         "Update"
       ],
