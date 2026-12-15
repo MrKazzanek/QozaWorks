@@ -8,5 +8,38 @@
     "Categories",
     "Complete Overhauls"
   ],
-  "packs": []
+  "packs": [
+    {
+      "id": "high_contrast_by_mrkazanek",
+      "name": "High Contrast",
+      "author": "MrKazanek",
+      "official": true,
+      "category": "Themes",
+      "capabilities": [
+        "Themes"
+      ],
+      "packVersion": "1.0.0",
+      "minepaintVersion": "1.0DEV1+",
+      "updatedAt": "2026-12-15",
+      "thumbnail": "assets/uploads/Zrzut_ekranu_2026-12-15_202801.png",
+      "images": [
+        "assets/uploads/Zrzut_ekranu_2026-12-15_202801.png"
+      ],
+      "shortDescription": "High contrast theme.",
+      "description": "A high contrast dark theme designed for maximum readability. It uses a pure black background, white text and borders, and bright yellow accents to make every element of the interface clearly distinguishable. Windows and tooltips are fully opaque, so nothing shows through behind them, and hover states are highlighted with a strong yellow outline. Success and danger buttons use light borders in addition to color, so they stay recognizable without relying on color alone. Ideal for users with low vision, bright environments or anyone who prefers a sharp, clean interface.",
+      "downloadUrl": "downloads/assetspacks/HighContrast_by_MrKazanek.zip",
+      "fileSize": "1.1 KB (.zip)",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minepaintVersion": "1.0DEV1+",
+          "releaseDate": "2026-12-15",
+          "fileSize": "1.1 KB (.zip)",
+          "downloadUrl": "downloads/assetspacks/HighContrast_by_MrKazanek.zip",
+          "notes": "Create a project"
+        }
+      ],
+      "changelog": "## v1.0.0\n- First release"
+    }
+  ]
 }
