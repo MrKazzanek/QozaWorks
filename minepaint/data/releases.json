@@ -1,6 +1,19 @@
 {
-  "latest": "Eg-Y26B01",
+  "latest": "1.0DEV1",
   "releases": [
+    {
+      "version": "1.0DEV1",
+      "title": "Version 1.0DEV1",
+      "type": "Developer Release",
+      "badgeStyle": "feature",
+      "date": "2026-12-15",
+      "displayDate": "December 15, 2026",
+      "summary": "MinePaint now runs in a resizable window and supports multiple languages (English and Polish) and light/dark/custom themes. It adds four new tools (Select & Move, Spray, Shade, Shapes), layer settings with flatten options, undo/redo, zoom and crop shortcuts, and a much more flexible export window (PNG, JPG, WEBP, GIF). Over 80 new blocks and animated and non-pixelated block types are included, along with a smarter inventory search, a redesigned start menu with recent files, and performance improvements. AssetsPacks can now add custom themes, languages, splash texts and inventory sorting rules, and a new version numbering system has been introduced.",
+      "downloadUrl": "https://www.mediafire.com/file/jes0mm9t7qi7dj6/MinePaint-Setup-1.0DEV1.exe/file",
+      "downloadLabel": "Download for Windows",
+      "installerType": "Windows Installer (.exe)",
+      "changelogId": "1.0DEV1"
+    },
     {
       "version": "Eg-Y26B01",
       "title": "Version Eg-Y26B01",

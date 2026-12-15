@@ -1,6 +1,7 @@
 {
   "defaultVersion": "Bt-Y26R01",
   "versions": [
+    "1.0DEV1",
     "Bt-Y26R01",
     "Alp-Y26R01",
     "Alp-Y25R02",
@@ -441,6 +442,198 @@
             "title": "Saving & Loading",
             "id": "save-and-load",
             "file": "content/docs/Alp-Y25R01/save_and_load.md"
+          }
+        ]
+      }
+    ],
+    "1.0DEV1": [
+      {
+        "category": "Getting Started",
+        "pages": [
+          {
+            "title": "Introduction",
+            "id": "intro",
+            "file": "content/docs/1.0DEV1/intro.md"
+          },
+          {
+            "title": "Authors",
+            "id": "authors",
+            "file": "content/docs/1.0DEV1/authors.md"
+          },
+          {
+            "title": "Installation",
+            "id": "install",
+            "file": "content/docs/1.0DEV1/install.md"
+          }
+        ]
+      },
+      {
+        "category": "Navigating the Program",
+        "pages": [
+          {
+            "title": "Splash Screen",
+            "id": "splash-screen",
+            "file": "content/docs/1.0DEV1/splash-screen.md"
+          },
+          {
+            "title": "Main Menu",
+            "id": "main-menu",
+            "file": "content/docs/1.0DEV1/main-menu.md"
+          },
+          {
+            "title": "Tool Selection",
+            "id": "tool-select",
+            "file": "content/docs/1.0DEV1/tool.md"
+          },
+          {
+            "title": "Drawing",
+            "id": "drawing",
+            "file": "content/docs/1.0DEV1/drawing.md"
+          },
+          {
+            "title": "Brush Size",
+            "id": "brush-size",
+            "file": "content/docs/1.0DEV1/tool_size.md"
+          },
+          {
+            "title": "Brush Shape",
+            "id": "brush-shape",
+            "file": "content/docs/1.0DEV1/brush_shape.md"
+          },
+          {
+            "title": "Filling",
+            "id": "filling",
+            "file": "content/docs/1.0DEV1/filling.md"
+          },
+          {
+            "title": "Block Flood Fill",
+            "id": "block-flood-fill",
+            "file": "content/docs/1.0DEV1/block-flood-fill.md"
+          },
+          {
+            "title": "Erasing",
+            "id": "erasing",
+            "file": "content/docs/1.0DEV1/erasing.md"
+          },
+          {
+            "title": "Quick Block Selection",
+            "id": "fast-pick-block",
+            "file": "content/docs/1.0DEV1/fast_pick_block.md"
+          },
+          {
+            "title": "Inventory",
+            "id": "inventory",
+            "file": "content/docs/1.0DEV1/draw_block_selection.md"
+          },
+          {
+            "title": "Blockstates Inventory",
+            "id": "blockstates",
+            "file": "content/docs/1.0DEV1/blockstates.md"
+          },
+          {
+            "title": "Custom Colors for Blocks or Their Elements",
+            "id": "custom-colors-for-blocks-or-their-elements",
+            "file": "content/docs/1.0DEV1/custom-colors-for-blocks-or-their-elements.md"
+          },
+          {
+            "title": "Hotbar",
+            "id": "hotbar",
+            "file": "content/docs/1.0DEV1/hotbar.md"
+          },
+          {
+            "title": "Saving & Loading",
+            "id": "save-and-load",
+            "file": "content/docs/1.0DEV1/save_and_load.md"
+          },
+          {
+            "title": "Clearing the Canvas",
+            "id": "clear",
+            "file": "content/docs/1.0DEV1/clear.md"
+          },
+          {
+            "title": "Resizing Canvas",
+            "id": "resize",
+            "file": "content/docs/1.0DEV1/resize.md"
+          },
+          {
+            "title": "Canvas Zooming & Navigation",
+            "id": "canvas-zooming-navigation",
+            "file": "content/docs/1.0DEV1/canvas-zooming-navigation.md"
+          },
+          {
+            "title": "Layers System",
+            "id": "layers",
+            "file": "content/docs/1.0DEV1/layers.md"
+          },
+          {
+            "title": "Weather System",
+            "id": "weather",
+            "file": "content/docs/1.0DEV1/weather.md"
+          },
+          {
+            "title": "Time System",
+            "id": "time",
+            "file": "content/docs/1.0DEV1/time.md"
+          },
+          {
+            "title": "Objects System",
+            "id": "objects",
+            "file": "content/docs/1.0DEV1/objects.md"
+          },
+          {
+            "title": "Keyboard Shortcuts",
+            "id": "shortcuts",
+            "file": "content/docs/1.0DEV1/shortcuts.md"
+          },
+          {
+            "title": "Efficiency Features",
+            "id": "efficiency",
+            "file": "content/docs/1.0DEV1/efficiency.md"
+          },
+          {
+            "title": "AssetsPacks",
+            "id": "assetspacks",
+            "file": "content/docs/1.0DEV1/assetspacks.md"
+          }
+        ]
+      },
+      {
+        "category": "Developers",
+        "pages": [
+          {
+            "title": "Overview",
+            "id": "overview",
+            "file": "content/docs/1.0DEV1/overview.md"
+          },
+          {
+            "title": "Pack Structure",
+            "id": "structure",
+            "file": "content/docs/1.0DEV1/structure.md"
+          },
+          {
+            "title": "Pack File (pack.json)",
+            "id": "pack",
+            "file": "content/docs/1.0DEV1/pack.md"
+          },
+          {
+            "title": "Create Own Block",
+            "id": "create-own-block",
+            "file": "content/docs/1.0DEV1/create-own-block.md"
+          },
+          {
+            "title": "Blocks Variants",
+            "id": "blocks-variants",
+            "file": "content/docs/1.0DEV1/blocks-variants.md"
+          },
+          {
+            "title": "Create Own Block Category",
+            "id": "create-own-block-category",
+            "file": "content/docs/1.0DEV1/create-own-block-category.md"
+          },
+          {
+            "title": "Sorting Blocks in the Inventory",
+            "id": "sorting-blocks-in-the-inventory",
+            "file": "content/docs/1.0DEV1/sorting-blocks-in-the-inventory.md"
           }
         ]
       }

@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "1.0DEV1",
+      "version": "1.0DEV1",
+      "title": "Minepaint is back!",
+      "type": "Developer Release",
+      "badgeStyle": "feature",
+      "date": "2026-12-15",
+      "displayDate": "December 15, 2026",
+      "author": "MrKazanek",
+      "coverImage": "assets/uploads/iluzja_chefrenA.png",
+      "summary": "Summary of changes in this update.",
+      "tags": [
+        "Update"
+      ],
+      "downloadUrl": "https://www.mediafire.com/file/jes0mm9t7qi7dj6/MinePaint-Setup-1.0DEV1.exe/file",
+      "file": "content/changelogs/10dev1.md"
+    },
+    {
       "id": "eg-y26b01",
       "version": "Eg-Y26B01",
       "title": "MinePaint Special Event Eg-Y26B01",

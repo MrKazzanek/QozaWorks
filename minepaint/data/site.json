@@ -131,20 +131,24 @@
         "value": "Windows 10 (64-bit) or newer"
       },
       {
-        "label": "Memory (RAM)",
-        "value": "500 MB or more"
+        "label": "Processor (CPU)",
+        "value": "2-core 64-bit x86_64 CPU @ ~2.0 GHz"
       },
       {
-        "label": "Storage",
-        "value": "500 MB available space"
+        "label": "Memory (RAM)",
+        "value": "2 GB"
+      },
+      {
+        "label": "Graphics Card (GPU)",
+        "value": "Integrated or dedicated GPU with Vulkan 1.0+ support and at least 512 MB VRAM"
       },
       {
         "label": "Display",
-        "value": "700 × 600 resolution"
+        "value": "750x600 resolution"
       },
       {
-        "label": "Graphics",
-        "value": "Vulkan"
+        "label": "Storage",
+        "value": "500 MB"
       }
     ],
     "recommended": [
@@ -153,20 +157,24 @@
         "value": "Windows 10 (64-bit) or newer"
       },
       {
+        "label": "Processor (CPU)",
+        "value": "Quad-core (or better) x86_64"
+      },
+      {
         "label": "Memory (RAM)",
-        "value": "1 GB"
+        "value": "4 GB"
+      },
+      {
+        "label": "Graphics Card (GPU)",
+        "value": "Integrated or dedicated with Vulkan 1.2+ support and min. 1 GB VRAM"
+      },
+      {
+        "label": "Display",
+        "value": "1920x1080 resolution"
       },
       {
         "label": "Storage",
         "value": "1 GB"
-      },
-      {
-        "label": "Display",
-        "value": "1920 × 1080 resolution"
-      },
-      {
-        "label": "Graphics",
-        "value": "Vulkan"
       }
     ]
   },
